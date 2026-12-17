@@ -1,0 +1,501 @@
+order_id,customer_id,order_date,order_status,payment_method,shipping_city,shipping_state,total_amount
+ORD001,CUST001,2025-02-10,Delivered,Upi,Hyderabad,Telangana,1298.00
+ORD002,CUST002,2025-02-11,Shipped,Credit Card,Bengaluru,Karnataka,2499.00
+ORD003,CUST003,2025-02-12,Pending,Cod,Chennai,Tamil Nadu,499.00
+ORD004,CUST004,2025-02-13,Cancelled,Debit Card,Mumbai,Maharashtra,5999.00
+ORD005,CUST005,2025-02-14,Delivered,Net Banking,Delhi,Delhi,1800.00
+ORD006,CUST162,2025-12-28,Delivered,Net Banking,Vijayawada,Andhra Pradesh,1739.94
+ORD007,CUST244,2025-08-21,Delivered,Credit Card,Delhi,Delhi,13141.83
+ORD008,CUST131,2025-03-06,Shipped,Cod,Coimbatore,Tamil Nadu,9260.55
+ORD009,CUST037,2025-04-22,Pending,Debit Card,Mumbai,Maharashtra,1908.80
+ORD010,CUST209,2025-04-27,Shipped,Upi,Hyderabad,Telangana,3989.81
+ORD011,CUST142,2025-12-12,Pending,Debit Card,Bengaluru,Karnataka,13660.66
+ORD012,CUST082,2025-06-28,Delivered,Cod,Delhi,Delhi,14118.51
+ORD013,CUST230,2025-01-20,Pending,Upi,Kolkata,West Bengal,6725.29
+ORD014,CUST222,2025-03-02,Pending,Net Banking,Hyderabad,Telangana,107.69
+ORD015,CUST156,2025-11-07,Cancelled,Cod,Jaipur,Rajasthan,12624.02
+ORD016,CUST235,2025-11-15,Shipped,Debit Card,Jaipur,Rajasthan,3241.20
+ORD017,CUST164,2025-01-23,Pending,Upi,Pune,Maharashtra,900.30
+ORD018,CUST146,2025-06-16,Shipped,Cod,Pune,Maharashtra,14287.77
+ORD019,CUST153,2025-11-09,Delivered,Net Banking,Kolkata,West Bengal,6848.11
+ORD020,CUST184,2025-01-17,Pending,Credit Card,Mumbai,Maharashtra,4170.82
+ORD021,CUST114,2025-07-11,Delivered,Upi,Delhi,Delhi,5019.62
+ORD022,CUST060,2025-08-27,Shipped,Cod,Kolkata,West Bengal,2182.59
+ORD023,CUST116,2025-06-13,Cancelled,Debit Card,Jaipur,Rajasthan,9660.97
+ORD024,CUST204,2025-05-05,Delivered,Cod,Bengaluru,Karnataka,4876.90
+ORD025,CUST164,2025-07-24,Pending,Cod,Hyderabad,Telangana,4509.45
+ORD026,CUST033,2025-12-10,Cancelled,Credit Card,Vijayawada,Andhra Pradesh,8840.47
+ORD027,CUST200,2025-12-25,Shipped,Net Banking,Hyderabad,Telangana,4385.51
+ORD028,CUST152,2025-10-31,Cancelled,Debit Card,Jaipur,Rajasthan,5996.88
+ORD029,CUST233,2025-04-12,Delivered,Upi,Coimbatore,Tamil Nadu,13844.61
+ORD030,CUST002,2025-07-08,Shipped,Debit Card,Hyderabad,Telangana,12666.05
+ORD031,CUST164,2025-08-03,Cancelled,Net Banking,Pune,Maharashtra,14839.46
+ORD032,CUST151,2025-07-22,Delivered,Net Banking,Vijayawada,Andhra Pradesh,2713.96
+ORD033,CUST111,2025-01-21,Shipped,Net Banking,Jaipur,Rajasthan,1427.82
+ORD034,CUST077,2025-05-10,Shipped,Net Banking,Bengaluru,Karnataka,1294.09
+ORD035,CUST150,2025-01-10,Pending,Cod,Coimbatore,Tamil Nadu,1861.86
+ORD036,CUST189,2025-03-14,Delivered,Debit Card,Coimbatore,Tamil Nadu,5593.42
+ORD037,CUST008,2025-12-09,Shipped,Cod,Coimbatore,Tamil Nadu,6960.00
+ORD038,CUST139,2025-08-14,Cancelled,Credit Card,Mumbai,Maharashtra,8807.18
+ORD039,CUST005,2025-02-17,Delivered,Credit Card,Bengaluru,Karnataka,13196.62
+ORD040,CUST039,2025-04-25,Pending,Credit Card,Mumbai,Maharashtra,7732.61
+ORD041,CUST166,2025-04-09,Shipped,Credit Card,Bengaluru,Karnataka,1941.12
+ORD042,CUST103,2025-02-20,Pending,Cod,Chennai,Tamil Nadu,12297.79
+ORD043,CUST210,2025-05-13,Shipped,Credit Card,Mumbai,Maharashtra,6138.13
+ORD044,CUST139,2025-06-23,Shipped,Debit Card,Bengaluru,Karnataka,5237.52
+ORD045,CUST200,2025-06-28,Shipped,Credit Card,Bengaluru,Karnataka,3922.78
+ORD046,CUST207,2025-03-06,Shipped,Credit Card,Kolkata,West Bengal,5914.32
+ORD047,CUST052,2025-03-25,Pending,Net Banking,Delhi,Delhi,2341.21
+ORD048,CUST090,2025-04-16,Delivered,Debit Card,Kolkata,West Bengal,13672.09
+ORD049,CUST063,2025-05-12,Shipped,Credit Card,Delhi,Delhi,9308.36
+ORD050,CUST004,2025-02-11,Cancelled,Cod,Vijayawada,Andhra Pradesh,14266.91
+ORD051,CUST197,2025-04-04,Pending,Upi,Chennai,Tamil Nadu,2289.36
+ORD052,CUST198,2025-07-10,Cancelled,Upi,Chennai,Tamil Nadu,5366.12
+ORD053,CUST207,2025-01-16,Pending,Cod,Chennai,Tamil Nadu,12696.14
+ORD054,CUST026,2025-12-28,Shipped,Upi,Kolkata,West Bengal,7185.19
+ORD055,CUST154,2025-12-14,Cancelled,Cod,Kolkata,West Bengal,13159.13
+ORD056,CUST230,2025-02-18,Shipped,Credit Card,Jaipur,Rajasthan,5739.76
+ORD057,CUST238,2025-01-04,Shipped,Upi,Pune,Maharashtra,6849.61
+ORD058,CUST125,2025-01-29,Cancelled,Net Banking,Kolkata,West Bengal,3729.43
+ORD059,CUST140,2025-07-14,Delivered,Upi,Mumbai,Maharashtra,9629.08
+ORD060,CUST138,2025-02-23,Cancelled,Debit Card,Jaipur,Rajasthan,13267.23
+ORD061,CUST162,2025-12-29,Shipped,Cod,Chennai,Tamil Nadu,12181.72
+ORD062,CUST237,2025-08-27,Pending,Upi,Pune,Maharashtra,2922.72
+ORD063,CUST108,2025-12-27,Shipped,Upi,Pune,Maharashtra,14244.09
+ORD064,CUST024,2025-11-21,Shipped,Net Banking,Delhi,Delhi,14379.26
+ORD065,CUST119,2025-07-10,Delivered,Upi,Chennai,Tamil Nadu,912.45
+ORD066,CUST054,2025-11-08,Delivered,Upi,Pune,Maharashtra,7014.93
+ORD067,CUST078,2025-07-10,Delivered,Cod,Pune,Maharashtra,2091.28
+ORD068,CUST222,2025-09-17,Delivered,Upi,Kolkata,West Bengal,10193.18
+ORD069,CUST201,2025-03-25,Shipped,Upi,Kolkata,West Bengal,12497.14
+ORD070,CUST112,2025-08-25,Shipped,Net Banking,Pune,Maharashtra,8916.97
+ORD071,CUST204,2025-06-05,Cancelled,Debit Card,Jaipur,Rajasthan,6324.06
+ORD072,CUST227,2025-10-07,Pending,Debit Card,Vijayawada,Andhra Pradesh,1044.65
+ORD073,CUST168,2025-04-22,Shipped,Debit Card,Kolkata,West Bengal,10467.63
+ORD074,CUST206,2025-12-10,Shipped,Debit Card,Hyderabad,Telangana,9715.41
+ORD075,CUST003,2025-10-25,Cancelled,Net Banking,Coimbatore,Tamil Nadu,11737.20
+ORD076,CUST097,2025-04-09,Cancelled,Credit Card,Chennai,Tamil Nadu,4162.49
+ORD077,CUST057,2025-05-19,Pending,Debit Card,Kolkata,West Bengal,9515.95
+ORD078,CUST097,2025-08-07,Delivered,Debit Card,Mumbai,Maharashtra,8112.12
+ORD079,CUST172,2025-10-21,Cancelled,Debit Card,Coimbatore,Tamil Nadu,4044.72
+ORD080,CUST193,2025-01-15,Cancelled,Debit Card,Coimbatore,Tamil Nadu,1324.96
+ORD081,CUST168,2025-07-06,Cancelled,Upi,Coimbatore,Tamil Nadu,6645.09
+ORD082,CUST250,2025-07-16,Delivered,Debit Card,Mumbai,Maharashtra,11056.53
+ORD083,CUST013,2025-06-15,Cancelled,Credit Card,Kolkata,West Bengal,11553.58
+ORD084,CUST232,2025-11-12,Cancelled,Credit Card,Chennai,Tamil Nadu,6364.64
+ORD085,CUST022,2025-01-14,Cancelled,Upi,Mumbai,Maharashtra,5758.67
+ORD086,CUST073,2025-10-31,Cancelled,Debit Card,Bengaluru,Karnataka,2492.99
+ORD087,CUST153,2025-01-15,Pending,Debit Card,Coimbatore,Tamil Nadu,611.30
+ORD088,CUST214,2025-08-29,Pending,Net Banking,Jaipur,Rajasthan,6358.66
+ORD089,CUST132,2025-07-15,Shipped,Credit Card,Bengaluru,Karnataka,875.32
+ORD090,CUST139,2025-12-14,Shipped,Debit Card,Pune,Maharashtra,14803.76
+ORD091,CUST053,2025-01-06,Shipped,Net Banking,Pune,Maharashtra,713.00
+ORD092,CUST144,2025-06-22,Pending,Credit Card,Vijayawada,Andhra Pradesh,10736.34
+ORD093,CUST086,2025-03-14,Delivered,Upi,Pune,Maharashtra,3154.62
+ORD094,CUST166,2025-02-03,Shipped,Net Banking,Pune,Maharashtra,14812.60
+ORD095,CUST199,2025-08-30,Delivered,Upi,Bengaluru,Karnataka,6228.33
+ORD096,CUST207,2025-12-07,Shipped,Debit Card,Pune,Maharashtra,110.88
+ORD097,CUST232,2025-11-10,Delivered,Net Banking,Bengaluru,Karnataka,2363.27
+ORD098,CUST141,2025-07-25,Cancelled,Upi,Hyderabad,Telangana,5442.65
+ORD099,CUST209,2025-06-20,Pending,Credit Card,Hyderabad,Telangana,4853.90
+ORD100,CUST130,2025-03-10,Cancelled,Cod,Kolkata,West Bengal,173.28
+ORD101,CUST167,2025-05-10,Shipped,Net Banking,Kolkata,West Bengal,2034.07
+ORD102,CUST044,2025-09-05,Delivered,Credit Card,Chennai,Tamil Nadu,12616.75
+ORD103,CUST133,2025-12-14,Delivered,Cod,Bengaluru,Karnataka,12053.49
+ORD104,CUST002,2025-10-20,Cancelled,Cod,Jaipur,Rajasthan,14758.81
+ORD105,CUST094,2025-09-24,Cancelled,Credit Card,Vijayawada,Andhra Pradesh,11993.99
+ORD106,CUST137,2025-10-21,Cancelled,Debit Card,Jaipur,Rajasthan,11831.91
+ORD107,CUST133,2025-10-13,Shipped,Cod,Vijayawada,Andhra Pradesh,225.93
+ORD108,CUST175,2025-12-26,Pending,Credit Card,Jaipur,Rajasthan,12769.56
+ORD109,CUST118,2025-05-03,Cancelled,Debit Card,Kolkata,West Bengal,9826.65
+ORD110,CUST238,2025-05-18,Shipped,Cod,Pune,Maharashtra,4377.96
+ORD111,CUST248,2025-11-25,Delivered,Cod,Hyderabad,Telangana,8036.41
+ORD112,CUST250,2025-12-01,Pending,Credit Card,Delhi,Delhi,3800.24
+ORD113,CUST077,2025-01-19,Delivered,Debit Card,Kolkata,West Bengal,774.75
+ORD114,CUST011,2025-06-08,Cancelled,Cod,Mumbai,Maharashtra,10178.32
+ORD115,CUST074,2025-01-17,Pending,Cod,Coimbatore,Tamil Nadu,10912.06
+ORD116,CUST043,2025-12-31,Pending,Debit Card,Kolkata,West Bengal,1519.60
+ORD117,CUST028,2025-04-05,Pending,Net Banking,Pune,Maharashtra,2577.68
+ORD118,CUST005,2025-08-24,Pending,Credit Card,Mumbai,Maharashtra,4045.79
+ORD119,CUST101,2025-08-11,Shipped,Net Banking,Delhi,Delhi,14760.64
+ORD120,CUST008,2025-06-11,Pending,Debit Card,Coimbatore,Tamil Nadu,7032.52
+ORD121,CUST217,2025-03-30,Pending,Net Banking,Bengaluru,Karnataka,12968.47
+ORD122,CUST170,2025-12-08,Cancelled,Cod,Pune,Maharashtra,4222.25
+ORD123,CUST065,2025-05-25,Shipped,Credit Card,Delhi,Delhi,3197.22
+ORD124,CUST042,2025-11-18,Pending,Debit Card,Pune,Maharashtra,2063.99
+ORD125,CUST004,2025-09-21,Cancelled,Cod,Mumbai,Maharashtra,9220.98
+ORD126,CUST103,2025-06-01,Shipped,Cod,Kolkata,West Bengal,12806.48
+ORD127,CUST053,2025-11-13,Pending,Net Banking,Jaipur,Rajasthan,5794.69
+ORD128,CUST018,2025-08-02,Delivered,Credit Card,Hyderabad,Telangana,11831.01
+ORD129,CUST123,2025-04-04,Cancelled,Cod,Hyderabad,Telangana,9006.98
+ORD130,CUST102,2025-12-31,Cancelled,Credit Card,Coimbatore,Tamil Nadu,537.44
+ORD131,CUST123,2025-04-09,Delivered,Upi,Mumbai,Maharashtra,1449.66
+ORD132,CUST133,2025-03-06,Cancelled,Net Banking,Mumbai,Maharashtra,5070.62
+ORD133,CUST100,2025-01-16,Shipped,Net Banking,Pune,Maharashtra,10363.07
+ORD134,CUST046,2025-05-02,Pending,Net Banking,Delhi,Delhi,10032.78
+ORD135,CUST084,2025-03-28,Cancelled,Credit Card,Vijayawada,Andhra Pradesh,10508.22
+ORD136,CUST171,2025-11-18,Delivered,Debit Card,Pune,Maharashtra,1238.72
+ORD137,CUST235,2025-10-06,Delivered,Net Banking,Hyderabad,Telangana,9050.01
+ORD138,CUST232,2025-01-29,Shipped,Credit Card,Coimbatore,Tamil Nadu,4448.70
+ORD139,CUST217,2025-01-05,Shipped,Upi,Jaipur,Rajasthan,10752.31
+ORD140,CUST211,2025-02-12,Cancelled,Cod,Delhi,Delhi,10526.30
+ORD141,CUST142,2025-05-29,Delivered,Cod,Hyderabad,Telangana,6049.04
+ORD142,CUST247,2025-01-23,Cancelled,Upi,Chennai,Tamil Nadu,12959.69
+ORD143,CUST152,2025-08-10,Cancelled,Credit Card,Chennai,Tamil Nadu,4241.32
+ORD144,CUST236,2025-05-05,Delivered,Upi,Delhi,Delhi,114.75
+ORD145,CUST002,2025-02-04,Delivered,Cod,Pune,Maharashtra,11072.30
+ORD146,CUST225,2025-07-10,Pending,Credit Card,Kolkata,West Bengal,11333.91
+ORD147,CUST242,2025-05-22,Delivered,Debit Card,Jaipur,Rajasthan,13983.57
+ORD148,CUST045,2025-12-21,Delivered,Credit Card,Jaipur,Rajasthan,10929.51
+ORD149,CUST224,2025-03-14,Pending,Upi,Pune,Maharashtra,7576.52
+ORD150,CUST239,2025-01-31,Delivered,Net Banking,Hyderabad,Telangana,4877.85
+ORD151,CUST056,2025-07-25,Pending,Upi,Kolkata,West Bengal,7274.59
+ORD152,CUST181,2025-01-17,Shipped,Credit Card,Hyderabad,Telangana,3438.89
+ORD153,CUST230,2025-02-15,Cancelled,Cod,Delhi,Delhi,9647.90
+ORD154,CUST004,2025-08-05,Pending,Debit Card,Chennai,Tamil Nadu,10849.61
+ORD155,CUST110,2025-06-03,Delivered,Upi,Hyderabad,Telangana,7663.95
+ORD156,CUST195,2025-11-30,Pending,Debit Card,Delhi,Delhi,12260.52
+ORD157,CUST061,2025-09-03,Delivered,Cod,Jaipur,Rajasthan,4588.78
+ORD158,CUST113,2025-12-20,Pending,Credit Card,Delhi,Delhi,7597.39
+ORD159,CUST037,2025-10-01,Pending,Credit Card,Delhi,Delhi,414.68
+ORD160,CUST115,2025-12-20,Shipped,Debit Card,Delhi,Delhi,8346.02
+ORD161,CUST015,2025-07-09,Pending,Cod,Jaipur,Rajasthan,7357.63
+ORD162,CUST072,2025-09-27,Pending,Debit Card,Kolkata,West Bengal,4926.46
+ORD163,CUST112,2025-01-14,Pending,Upi,Bengaluru,Karnataka,11273.82
+ORD164,CUST200,2025-04-04,Cancelled,Upi,Delhi,Delhi,11514.03
+ORD165,CUST014,2025-12-07,Pending,Cod,Delhi,Delhi,5780.90
+ORD166,CUST017,2025-10-26,Shipped,Debit Card,Delhi,Delhi,7901.32
+ORD167,CUST083,2025-09-26,Pending,Credit Card,Coimbatore,Tamil Nadu,10446.81
+ORD168,CUST099,2025-08-23,Cancelled,Net Banking,Kolkata,West Bengal,12662.18
+ORD169,CUST211,2025-09-10,Shipped,Upi,Jaipur,Rajasthan,10207.20
+ORD170,CUST236,2025-11-28,Delivered,Net Banking,Kolkata,West Bengal,8860.00
+ORD171,CUST110,2025-10-11,Cancelled,Upi,Pune,Maharashtra,9937.34
+ORD172,CUST051,2025-08-08,Pending,Credit Card,Bengaluru,Karnataka,11086.26
+ORD173,CUST027,2025-08-04,Cancelled,Net Banking,Hyderabad,Telangana,13397.27
+ORD174,CUST167,2025-02-07,Delivered,Upi,Mumbai,Maharashtra,9174.97
+ORD175,CUST248,2025-05-28,Shipped,Credit Card,Coimbatore,Tamil Nadu,3561.39
+ORD176,CUST108,2025-09-19,Pending,Credit Card,Mumbai,Maharashtra,8679.12
+ORD177,CUST214,2025-07-23,Cancelled,Net Banking,Hyderabad,Telangana,4919.35
+ORD178,CUST034,2025-07-12,Cancelled,Cod,Chennai,Tamil Nadu,14170.85
+ORD179,CUST213,2025-11-19,Pending,Upi,Jaipur,Rajasthan,4167.19
+ORD180,CUST042,2025-10-30,Shipped,Debit Card,Delhi,Delhi,13736.41
+ORD181,CUST060,2025-05-30,Delivered,Debit Card,Jaipur,Rajasthan,14239.69
+ORD182,CUST102,2025-01-02,Shipped,Upi,Vijayawada,Andhra Pradesh,12702.23
+ORD183,CUST113,2025-11-19,Delivered,Net Banking,Kolkata,West Bengal,5400.66
+ORD184,CUST043,2025-09-12,Delivered,Cod,Mumbai,Maharashtra,8572.93
+ORD185,CUST134,2025-12-02,Delivered,Cod,Delhi,Delhi,473.07
+ORD186,CUST137,2025-09-04,Cancelled,Upi,Jaipur,Rajasthan,2523.84
+ORD187,CUST231,2025-05-03,Pending,Cod,Coimbatore,Tamil Nadu,6750.43
+ORD188,CUST169,2025-11-21,Cancelled,Net Banking,Jaipur,Rajasthan,2520.15
+ORD189,CUST094,2025-09-25,Shipped,Net Banking,Vijayawada,Andhra Pradesh,4792.66
+ORD190,CUST049,2025-08-13,Shipped,Credit Card,Kolkata,West Bengal,11617.37
+ORD191,CUST029,2025-05-19,Cancelled,Net Banking,Bengaluru,Karnataka,1349.30
+ORD192,CUST053,2025-06-26,Delivered,Cod,Hyderabad,Telangana,12818.13
+ORD193,CUST216,2025-06-01,Delivered,Debit Card,Chennai,Tamil Nadu,2817.39
+ORD194,CUST004,2025-10-12,Delivered,Upi,Vijayawada,Andhra Pradesh,14330.45
+ORD195,CUST210,2025-03-22,Shipped,Credit Card,Mumbai,Maharashtra,2095.70
+ORD196,CUST138,2025-01-09,Delivered,Net Banking,Chennai,Tamil Nadu,9587.92
+ORD197,CUST110,2025-11-06,Delivered,Cod,Chennai,Tamil Nadu,11892.02
+ORD198,CUST102,2025-01-27,Delivered,Upi,Kolkata,West Bengal,2256.56
+ORD199,CUST161,2025-02-20,Shipped,Credit Card,Mumbai,Maharashtra,11160.77
+ORD200,CUST019,2025-02-19,Pending,Debit Card,Mumbai,Maharashtra,2492.86
+ORD201,CUST111,2025-12-06,Shipped,Cod,Delhi,Delhi,10742.18
+ORD202,CUST216,2025-05-21,Delivered,Cod,Mumbai,Maharashtra,2900.56
+ORD203,CUST219,2025-09-28,Pending,Credit Card,Delhi,Delhi,13848.19
+ORD204,CUST095,2025-01-01,Cancelled,Debit Card,Bengaluru,Karnataka,615.99
+ORD205,CUST165,2025-07-15,Cancelled,Net Banking,Kolkata,West Bengal,5446.33
+ORD206,CUST190,2025-02-16,Cancelled,Net Banking,Delhi,Delhi,6320.53
+ORD207,CUST224,2025-09-12,Shipped,Credit Card,Delhi,Delhi,8717.73
+ORD208,CUST021,2025-03-15,Delivered,Cod,Hyderabad,Telangana,4356.18
+ORD209,CUST098,2025-12-23,Delivered,Upi,Bengaluru,Karnataka,2037.99
+ORD210,CUST120,2025-05-13,Delivered,Net Banking,Chennai,Tamil Nadu,11341.15
+ORD211,CUST033,2025-02-13,Cancelled,Upi,Coimbatore,Tamil Nadu,2200.52
+ORD212,CUST150,2025-12-08,Delivered,Debit Card,Delhi,Delhi,10498.36
+ORD213,CUST007,2025-12-07,Shipped,Upi,Jaipur,Rajasthan,8513.22
+ORD214,CUST045,2025-05-18,Cancelled,Cod,Mumbai,Maharashtra,11908.93
+ORD215,CUST242,2025-10-20,Pending,Credit Card,Delhi,Delhi,2875.50
+ORD216,CUST211,2025-06-14,Pending,Net Banking,Jaipur,Rajasthan,14676.73
+ORD217,CUST021,2025-03-10,Cancelled,Credit Card,Mumbai,Maharashtra,11920.30
+ORD218,CUST023,2025-10-23,Pending,Upi,Vijayawada,Andhra Pradesh,1195.94
+ORD219,CUST150,2025-08-17,Cancelled,Credit Card,Jaipur,Rajasthan,7799.30
+ORD220,CUST011,2025-11-02,Cancelled,Upi,Hyderabad,Telangana,12744.78
+ORD221,CUST105,2025-04-07,Delivered,Credit Card,Coimbatore,Tamil Nadu,7798.38
+ORD222,CUST048,2025-08-16,Pending,Cod,Jaipur,Rajasthan,4603.05
+ORD223,CUST015,2025-01-17,Delivered,Upi,Kolkata,West Bengal,12266.19
+ORD224,CUST093,2025-05-18,Shipped,Upi,Bengaluru,Karnataka,4603.25
+ORD225,CUST033,2025-07-09,Shipped,Credit Card,Delhi,Delhi,10554.53
+ORD226,CUST110,2025-11-19,Delivered,Upi,Coimbatore,Tamil Nadu,3589.62
+ORD227,CUST078,2025-05-26,Shipped,Credit Card,Jaipur,Rajasthan,14482.69
+ORD228,CUST122,2025-03-27,Shipped,Cod,Delhi,Delhi,8662.51
+ORD229,CUST059,2025-04-24,Shipped,Debit Card,Coimbatore,Tamil Nadu,4910.61
+ORD230,CUST088,2025-03-22,Pending,Credit Card,Kolkata,West Bengal,5970.30
+ORD231,CUST084,2025-05-26,Shipped,Cod,Coimbatore,Tamil Nadu,1735.80
+ORD232,CUST150,2025-07-28,Pending,Debit Card,Kolkata,West Bengal,14374.76
+ORD233,CUST179,2025-02-17,Shipped,Cod,Pune,Maharashtra,7573.79
+ORD234,CUST017,2025-01-03,Pending,Credit Card,Pune,Maharashtra,2674.65
+ORD235,CUST088,2025-05-02,Cancelled,Credit Card,Delhi,Delhi,245.77
+ORD236,CUST029,2025-01-21,Delivered,Debit Card,Delhi,Delhi,1039.01
+ORD237,CUST028,2025-03-16,Delivered,Debit Card,Vijayawada,Andhra Pradesh,11770.26
+ORD238,CUST249,2025-12-10,Delivered,Credit Card,Bengaluru,Karnataka,5948.24
+ORD239,CUST240,2025-02-24,Shipped,Debit Card,Pune,Maharashtra,4761.11
+ORD240,CUST118,2025-06-20,Pending,Upi,Pune,Maharashtra,8064.70
+ORD241,CUST163,2025-06-10,Cancelled,Net Banking,Vijayawada,Andhra Pradesh,1896.56
+ORD242,CUST024,2025-11-30,Cancelled,Debit Card,Chennai,Tamil Nadu,10622.62
+ORD243,CUST035,2025-09-01,Delivered,Credit Card,Mumbai,Maharashtra,14717.08
+ORD244,CUST169,2025-11-20,Pending,Net Banking,Coimbatore,Tamil Nadu,13187.44
+ORD245,CUST235,2025-10-22,Pending,Cod,Bengaluru,Karnataka,2514.70
+ORD246,CUST142,2025-09-01,Shipped,Credit Card,Hyderabad,Telangana,14839.25
+ORD247,CUST133,2025-03-03,Delivered,Cod,Jaipur,Rajasthan,11031.09
+ORD248,CUST160,2025-01-24,Shipped,Upi,Mumbai,Maharashtra,10863.77
+ORD249,CUST093,2025-08-11,Delivered,Upi,Coimbatore,Tamil Nadu,11899.01
+ORD250,CUST187,2025-06-18,Shipped,Debit Card,Vijayawada,Andhra Pradesh,1970.91
+ORD251,CUST094,2025-12-09,Delivered,Upi,Kolkata,West Bengal,5178.83
+ORD252,CUST026,2025-11-28,Delivered,Cod,Jaipur,Rajasthan,763.37
+ORD253,CUST172,2025-10-16,Delivered,Net Banking,Coimbatore,Tamil Nadu,6611.14
+ORD254,CUST127,2025-10-16,Shipped,Credit Card,Coimbatore,Tamil Nadu,1400.15
+ORD255,CUST036,2025-02-26,Pending,Debit Card,Chennai,Tamil Nadu,6365.89
+ORD256,CUST023,2025-12-01,Shipped,Upi,Jaipur,Rajasthan,5581.58
+ORD257,CUST130,2025-04-18,Shipped,Credit Card,Hyderabad,Telangana,7271.93
+ORD258,CUST115,2025-01-23,Delivered,Net Banking,Coimbatore,Tamil Nadu,11253.63
+ORD259,CUST095,2025-03-15,Shipped,Credit Card,Coimbatore,Tamil Nadu,1184.83
+ORD260,CUST010,2025-05-20,Shipped,Debit Card,Hyderabad,Telangana,1315.10
+ORD261,CUST203,2025-08-26,Shipped,Debit Card,Pune,Maharashtra,11563.32
+ORD262,CUST077,2025-10-06,Shipped,Cod,Vijayawada,Andhra Pradesh,12831.67
+ORD263,CUST198,2025-11-02,Delivered,Debit Card,Bengaluru,Karnataka,11588.43
+ORD264,CUST043,2025-05-08,Shipped,Upi,Pune,Maharashtra,1526.88
+ORD265,CUST155,2025-12-10,Cancelled,Cod,Jaipur,Rajasthan,5356.77
+ORD266,CUST021,2025-03-11,Delivered,Upi,Mumbai,Maharashtra,3795.66
+ORD267,CUST025,2025-07-23,Shipped,Debit Card,Delhi,Delhi,7823.62
+ORD268,CUST069,2025-04-10,Delivered,Upi,Hyderabad,Telangana,444.69
+ORD269,CUST040,2025-10-28,Shipped,Upi,Mumbai,Maharashtra,13232.38
+ORD270,CUST070,2025-11-23,Pending,Debit Card,Delhi,Delhi,780.61
+ORD271,CUST037,2025-08-08,Cancelled,Net Banking,Mumbai,Maharashtra,14671.64
+ORD272,CUST238,2025-10-21,Delivered,Debit Card,Coimbatore,Tamil Nadu,12348.15
+ORD273,CUST132,2025-06-07,Cancelled,Credit Card,Mumbai,Maharashtra,7645.49
+ORD274,CUST002,2025-08-23,Pending,Upi,Bengaluru,Karnataka,9204.14
+ORD275,CUST109,2025-12-19,Delivered,Upi,Pune,Maharashtra,8061.98
+ORD276,CUST179,2025-06-24,Shipped,Net Banking,Kolkata,West Bengal,6639.05
+ORD277,CUST007,2025-07-21,Pending,Cod,Vijayawada,Andhra Pradesh,9993.93
+ORD278,CUST171,2025-03-23,Delivered,Upi,Delhi,Delhi,13425.45
+ORD279,CUST235,2025-01-02,Shipped,Net Banking,Pune,Maharashtra,5307.90
+ORD280,CUST157,2025-06-14,Pending,Credit Card,Bengaluru,Karnataka,6098.76
+ORD281,CUST058,2025-10-21,Pending,Credit Card,Jaipur,Rajasthan,7955.44
+ORD282,CUST152,2025-05-21,Pending,Debit Card,Pune,Maharashtra,14206.50
+ORD283,CUST151,2025-11-30,Delivered,Cod,Chennai,Tamil Nadu,3765.53
+ORD284,CUST230,2025-11-27,Shipped,Upi,Mumbai,Maharashtra,7506.44
+ORD285,CUST134,2025-04-02,Pending,Credit Card,Pune,Maharashtra,14275.53
+ORD286,CUST228,2025-03-15,Pending,Cod,Delhi,Delhi,8115.74
+ORD287,CUST025,2025-10-11,Cancelled,Cod,Jaipur,Rajasthan,8401.75
+ORD288,CUST214,2025-08-16,Shipped,Upi,Coimbatore,Tamil Nadu,10717.52
+ORD289,CUST052,2025-07-04,Pending,Net Banking,Pune,Maharashtra,12090.03
+ORD290,CUST242,2025-11-01,Delivered,Net Banking,Vijayawada,Andhra Pradesh,10158.68
+ORD291,CUST238,2025-12-12,Pending,Debit Card,Mumbai,Maharashtra,7528.25
+ORD292,CUST164,2025-10-14,Cancelled,Upi,Chennai,Tamil Nadu,14155.86
+ORD293,CUST214,2025-08-08,Pending,Cod,Delhi,Delhi,12906.27
+ORD294,CUST137,2025-11-30,Cancelled,Debit Card,Pune,Maharashtra,5602.93
+ORD295,CUST060,2025-08-02,Cancelled,Debit Card,Vijayawada,Andhra Pradesh,7201.72
+ORD296,CUST041,2025-08-09,Cancelled,Debit Card,Coimbatore,Tamil Nadu,14796.18
+ORD297,CUST199,2025-09-05,Pending,Credit Card,Chennai,Tamil Nadu,7509.24
+ORD298,CUST179,2025-02-10,Cancelled,Net Banking,Delhi,Delhi,6323.59
+ORD299,CUST016,2025-01-15,Cancelled,Upi,Pune,Maharashtra,6837.38
+ORD300,CUST248,2025-05-08,Cancelled,Cod,Hyderabad,Telangana,6660.41
+ORD301,CUST249,2025-08-05,Delivered,Upi,Jaipur,Rajasthan,14073.07
+ORD302,CUST106,2025-05-29,Shipped,Upi,Coimbatore,Tamil Nadu,6704.13
+ORD303,CUST228,2025-04-02,Shipped,Upi,Delhi,Delhi,11515.19
+ORD304,CUST013,2025-08-03,Pending,Cod,Vijayawada,Andhra Pradesh,10317.59
+ORD305,CUST159,2025-04-11,Pending,Net Banking,Chennai,Tamil Nadu,6056.92
+ORD306,CUST098,2025-08-21,Cancelled,Cod,Chennai,Tamil Nadu,12305.87
+ORD307,CUST201,2025-02-27,Shipped,Credit Card,Delhi,Delhi,11588.14
+ORD308,CUST064,2025-12-30,Shipped,Net Banking,Kolkata,West Bengal,13467.33
+ORD309,CUST015,2025-06-16,Shipped,Debit Card,Bengaluru,Karnataka,10325.01
+ORD310,CUST193,2025-11-30,Shipped,Credit Card,Chennai,Tamil Nadu,10572.13
+ORD311,CUST059,2025-12-01,Shipped,Credit Card,Kolkata,West Bengal,14979.15
+ORD312,CUST127,2025-04-10,Delivered,Net Banking,Jaipur,Rajasthan,5968.93
+ORD313,CUST014,2025-02-03,Cancelled,Net Banking,Kolkata,West Bengal,14303.06
+ORD314,CUST199,2025-10-27,Pending,Credit Card,Mumbai,Maharashtra,5125.22
+ORD315,CUST037,2025-12-21,Delivered,Net Banking,Vijayawada,Andhra Pradesh,3590.46
+ORD316,CUST210,2025-04-26,Pending,Upi,Bengaluru,Karnataka,7007.99
+ORD317,CUST119,2025-05-07,Cancelled,Credit Card,Kolkata,West Bengal,6293.12
+ORD318,CUST240,2025-04-01,Pending,Net Banking,Mumbai,Maharashtra,6044.47
+ORD319,CUST171,2025-08-23,Shipped,Net Banking,Coimbatore,Tamil Nadu,7655.27
+ORD320,CUST083,2025-06-15,Cancelled,Cod,Vijayawada,Andhra Pradesh,1314.46
+ORD321,CUST234,2025-10-30,Shipped,Debit Card,Coimbatore,Tamil Nadu,4884.51
+ORD322,CUST003,2025-05-22,Delivered,Net Banking,Mumbai,Maharashtra,919.97
+ORD323,CUST224,2025-04-15,Cancelled,Cod,Coimbatore,Tamil Nadu,3331.47
+ORD324,CUST231,2025-12-16,Pending,Credit Card,Bengaluru,Karnataka,14594.07
+ORD325,CUST230,2025-01-18,Delivered,Net Banking,Hyderabad,Telangana,6233.50
+ORD326,CUST009,2025-10-31,Delivered,Debit Card,Coimbatore,Tamil Nadu,10010.57
+ORD327,CUST219,2025-10-30,Cancelled,Net Banking,Coimbatore,Tamil Nadu,5522.81
+ORD328,CUST010,2025-06-27,Pending,Credit Card,Jaipur,Rajasthan,8793.26
+ORD329,CUST159,2025-10-06,Pending,Net Banking,Mumbai,Maharashtra,7330.12
+ORD330,CUST090,2025-01-17,Cancelled,Debit Card,Mumbai,Maharashtra,1456.06
+ORD331,CUST052,2025-04-09,Delivered,Cod,Chennai,Tamil Nadu,1215.31
+ORD332,CUST126,2025-10-30,Shipped,Upi,Hyderabad,Telangana,8325.38
+ORD333,CUST013,2025-07-14,Shipped,Cod,Chennai,Tamil Nadu,653.79
+ORD334,CUST234,2025-01-19,Cancelled,Credit Card,Chennai,Tamil Nadu,12221.77
+ORD335,CUST170,2025-08-21,Delivered,Debit Card,Jaipur,Rajasthan,859.07
+ORD336,CUST163,2025-02-15,Pending,Credit Card,Bengaluru,Karnataka,10402.66
+ORD337,CUST002,2025-09-02,Pending,Debit Card,Jaipur,Rajasthan,1999.43
+ORD338,CUST205,2025-07-24,Cancelled,Net Banking,Hyderabad,Telangana,10146.11
+ORD339,CUST058,2025-11-01,Delivered,Credit Card,Chennai,Tamil Nadu,2518.89
+ORD340,CUST010,2025-08-20,Shipped,Net Banking,Mumbai,Maharashtra,11125.95
+ORD341,CUST173,2025-05-06,Shipped,Cod,Bengaluru,Karnataka,465.92
+ORD342,CUST177,2025-11-04,Cancelled,Debit Card,Coimbatore,Tamil Nadu,9480.27
+ORD343,CUST134,2025-01-03,Pending,Debit Card,Coimbatore,Tamil Nadu,8197.08
+ORD344,CUST035,2025-04-28,Pending,Net Banking,Kolkata,West Bengal,5468.81
+ORD345,CUST145,2025-08-27,Pending,Cod,Coimbatore,Tamil Nadu,3006.60
+ORD346,CUST114,2025-09-21,Shipped,Cod,Mumbai,Maharashtra,1242.73
+ORD347,CUST135,2025-10-17,Cancelled,Credit Card,Kolkata,West Bengal,10167.66
+ORD348,CUST109,2025-01-19,Cancelled,Credit Card,Pune,Maharashtra,7777.82
+ORD349,CUST148,2025-12-30,Cancelled,Cod,Vijayawada,Andhra Pradesh,3127.62
+ORD350,CUST248,2025-12-14,Pending,Upi,Chennai,Tamil Nadu,4378.23
+ORD351,CUST133,2025-09-03,Shipped,Cod,Jaipur,Rajasthan,4681.87
+ORD352,CUST192,2025-04-17,Pending,Debit Card,Mumbai,Maharashtra,825.75
+ORD353,CUST094,2025-01-10,Pending,Debit Card,Delhi,Delhi,12776.40
+ORD354,CUST191,2025-05-09,Shipped,Cod,Chennai,Tamil Nadu,12545.70
+ORD355,CUST250,2025-07-23,Shipped,Debit Card,Chennai,Tamil Nadu,5864.21
+ORD356,CUST114,2025-10-03,Pending,Debit Card,Kolkata,West Bengal,6542.88
+ORD357,CUST074,2025-11-12,Shipped,Cod,Jaipur,Rajasthan,7270.74
+ORD358,CUST113,2025-08-06,Delivered,Debit Card,Bengaluru,Karnataka,14685.02
+ORD359,CUST183,2025-04-10,Pending,Credit Card,Pune,Maharashtra,7222.36
+ORD360,CUST037,2025-08-20,Pending,Credit Card,Coimbatore,Tamil Nadu,7072.68
+ORD361,CUST214,2025-03-30,Delivered,Upi,Jaipur,Rajasthan,7350.33
+ORD362,CUST107,2025-06-15,Pending,Debit Card,Hyderabad,Telangana,1415.08
+ORD363,CUST048,2025-10-04,Delivered,Net Banking,Kolkata,West Bengal,11776.90
+ORD364,CUST246,2025-12-19,Cancelled,Debit Card,Kolkata,West Bengal,9502.28
+ORD365,CUST236,2025-12-23,Cancelled,Debit Card,Coimbatore,Tamil Nadu,6251.61
+ORD366,CUST173,2025-06-24,Cancelled,Credit Card,Mumbai,Maharashtra,8198.43
+ORD367,CUST031,2025-05-10,Cancelled,Credit Card,Pune,Maharashtra,6518.22
+ORD368,CUST200,2025-12-20,Pending,Cod,Bengaluru,Karnataka,5004.95
+ORD369,CUST118,2025-02-04,Shipped,Debit Card,Coimbatore,Tamil Nadu,3110.63
+ORD370,CUST161,2025-01-04,Cancelled,Net Banking,Chennai,Tamil Nadu,12998.30
+ORD371,CUST019,2025-09-08,Cancelled,Net Banking,Delhi,Delhi,10467.47
+ORD372,CUST245,2025-11-29,Delivered,Debit Card,Chennai,Tamil Nadu,6765.62
+ORD373,CUST043,2025-04-28,Delivered,Cod,Pune,Maharashtra,8714.45
+ORD374,CUST124,2025-04-30,Cancelled,Net Banking,Delhi,Delhi,2887.39
+ORD375,CUST097,2025-11-08,Pending,Credit Card,Coimbatore,Tamil Nadu,1695.53
+ORD376,CUST131,2025-09-26,Shipped,Debit Card,Chennai,Tamil Nadu,7852.62
+ORD377,CUST067,2025-10-17,Pending,Net Banking,Hyderabad,Telangana,2402.31
+ORD378,CUST038,2025-08-09,Shipped,Net Banking,Kolkata,West Bengal,10343.09
+ORD379,CUST024,2025-08-14,Pending,Cod,Chennai,Tamil Nadu,8357.62
+ORD380,CUST118,2025-07-26,Shipped,Cod,Jaipur,Rajasthan,2410.38
+ORD381,CUST051,2025-08-02,Delivered,Cod,Jaipur,Rajasthan,6078.32
+ORD382,CUST186,2025-09-08,Shipped,Credit Card,Mumbai,Maharashtra,235.70
+ORD383,CUST090,2025-04-06,Cancelled,Credit Card,Pune,Maharashtra,4795.77
+ORD384,CUST008,2025-09-10,Delivered,Net Banking,Hyderabad,Telangana,433.22
+ORD385,CUST134,2025-01-27,Shipped,Credit Card,Chennai,Tamil Nadu,10833.71
+ORD386,CUST080,2025-06-18,Cancelled,Upi,Kolkata,West Bengal,4472.49
+ORD387,CUST108,2025-03-28,Shipped,Credit Card,Hyderabad,Telangana,7879.45
+ORD388,CUST170,2025-06-23,Cancelled,Net Banking,Kolkata,West Bengal,8393.16
+ORD389,CUST225,2025-07-21,Cancelled,Debit Card,Pune,Maharashtra,5718.80
+ORD390,CUST113,2025-09-14,Pending,Cod,Pune,Maharashtra,2909.88
+ORD391,CUST066,2025-11-11,Shipped,Net Banking,Chennai,Tamil Nadu,5557.41
+ORD392,CUST087,2025-08-05,Delivered,Cod,Mumbai,Maharashtra,3500.61
+ORD393,CUST169,2025-01-28,Pending,Debit Card,Pune,Maharashtra,13204.57
+ORD394,CUST066,2025-04-24,Pending,Debit Card,Coimbatore,Tamil Nadu,3460.50
+ORD395,CUST045,2025-03-31,Delivered,Net Banking,Delhi,Delhi,2948.43
+ORD396,CUST175,2025-11-09,Cancelled,Cod,Coimbatore,Tamil Nadu,1124.61
+ORD397,CUST032,2025-03-26,Pending,Cod,Mumbai,Maharashtra,9919.91
+ORD398,CUST151,2025-09-15,Cancelled,Credit Card,Bengaluru,Karnataka,7897.43
+ORD399,CUST156,2025-01-30,Cancelled,Net Banking,Vijayawada,Andhra Pradesh,11023.04
+ORD400,CUST116,2025-10-31,Shipped,Net Banking,Pune,Maharashtra,11254.17
+ORD401,CUST126,2025-01-25,Delivered,Credit Card,Kolkata,West Bengal,1319.56
+ORD402,CUST120,2025-10-20,Cancelled,Upi,Bengaluru,Karnataka,8091.65
+ORD403,CUST202,2025-09-27,Shipped,Net Banking,Bengaluru,Karnataka,11831.85
+ORD404,CUST212,2025-04-21,Cancelled,Debit Card,Jaipur,Rajasthan,12748.16
+ORD405,CUST063,2025-02-16,Pending,Upi,Chennai,Tamil Nadu,5591.92
+ORD406,CUST156,2025-05-05,Shipped,Debit Card,Chennai,Tamil Nadu,11766.90
+ORD407,CUST076,2025-06-13,Pending,Upi,Chennai,Tamil Nadu,13082.09
+ORD408,CUST056,2025-11-28,Pending,Net Banking,Delhi,Delhi,2847.52
+ORD409,CUST076,2025-04-01,Shipped,Upi,Kolkata,West Bengal,9986.02
+ORD410,CUST115,2025-05-11,Shipped,Cod,Coimbatore,Tamil Nadu,8536.96
+ORD411,CUST205,2025-11-29,Cancelled,Credit Card,Chennai,Tamil Nadu,10405.09
+ORD412,CUST082,2025-05-11,Cancelled,Debit Card,Pune,Maharashtra,713.04
+ORD413,CUST117,2025-10-03,Shipped,Upi,Vijayawada,Andhra Pradesh,4641.14
+ORD414,CUST213,2025-03-05,Shipped,Cod,Bengaluru,Karnataka,163.13
+ORD415,CUST003,2025-08-05,Delivered,Net Banking,Hyderabad,Telangana,238.92
+ORD416,CUST050,2025-01-27,Pending,Cod,Chennai,Tamil Nadu,8398.61
+ORD417,CUST017,2025-09-22,Pending,Upi,Kolkata,West Bengal,982.98
+ORD418,CUST184,2025-10-26,Cancelled,Net Banking,Mumbai,Maharashtra,2652.39
+ORD419,CUST226,2025-12-16,Pending,Upi,Chennai,Tamil Nadu,5665.71
+ORD420,CUST138,2025-01-18,Cancelled,Cod,Vijayawada,Andhra Pradesh,10752.73
+ORD421,CUST047,2025-06-30,Delivered,Debit Card,Delhi,Delhi,5766.06
+ORD422,CUST200,2025-12-26,Pending,Net Banking,Delhi,Delhi,7730.17
+ORD423,CUST180,2025-09-28,Shipped,Net Banking,Vijayawada,Andhra Pradesh,13407.24
+ORD424,CUST043,2025-08-06,Cancelled,Cod,Delhi,Delhi,6036.17
+ORD425,CUST095,2025-06-09,Cancelled,Cod,Jaipur,Rajasthan,2132.15
+ORD426,CUST197,2025-10-18,Shipped,Cod,Jaipur,Rajasthan,9464.45
+ORD427,CUST034,2025-11-01,Pending,Upi,Mumbai,Maharashtra,5515.81
+ORD428,CUST187,2025-10-09,Delivered,Net Banking,Vijayawada,Andhra Pradesh,12456.02
+ORD429,CUST104,2025-11-15,Shipped,Credit Card,Pune,Maharashtra,6116.94
+ORD430,CUST124,2025-06-17,Pending,Credit Card,Vijayawada,Andhra Pradesh,6321.12
+ORD431,CUST204,2025-07-21,Cancelled,Net Banking,Pune,Maharashtra,5081.98
+ORD432,CUST224,2025-06-27,Delivered,Credit Card,Jaipur,Rajasthan,7656.76
+ORD433,CUST042,2025-02-25,Delivered,Cod,Mumbai,Maharashtra,1627.00
+ORD434,CUST170,2025-03-21,Pending,Debit Card,Hyderabad,Telangana,14863.52
+ORD435,CUST137,2025-12-10,Cancelled,Credit Card,Hyderabad,Telangana,12558.50
+ORD436,CUST209,2025-11-04,Delivered,Cod,Hyderabad,Telangana,4834.15
+ORD437,CUST024,2025-11-15,Pending,Debit Card,Bengaluru,Karnataka,8672.91
+ORD438,CUST245,2025-12-01,Pending,Cod,Mumbai,Maharashtra,1955.98
+ORD439,CUST103,2025-10-14,Cancelled,Cod,Mumbai,Maharashtra,6456.57
+ORD440,CUST122,2025-03-18,Shipped,Cod,Bengaluru,Karnataka,9066.94
+ORD441,CUST017,2025-12-11,Shipped,Upi,Coimbatore,Tamil Nadu,818.42
+ORD442,CUST059,2025-10-07,Delivered,Cod,Vijayawada,Andhra Pradesh,9245.39
+ORD443,CUST029,2025-09-29,Pending,Net Banking,Vijayawada,Andhra Pradesh,12796.81
+ORD444,CUST211,2025-05-15,Cancelled,Debit Card,Coimbatore,Tamil Nadu,13206.36
+ORD445,CUST053,2025-06-17,Delivered,Cod,Bengaluru,Karnataka,12889.35
+ORD446,CUST004,2025-05-18,Pending,Credit Card,Hyderabad,Telangana,9046.83
+ORD447,CUST214,2025-11-22,Pending,Cod,Bengaluru,Karnataka,3451.14
+ORD448,CUST155,2025-11-03,Cancelled,Credit Card,Kolkata,West Bengal,13534.43
+ORD449,CUST182,2025-03-04,Cancelled,Upi,Pune,Maharashtra,4003.81
+ORD450,CUST196,2025-09-28,Pending,Credit Card,Mumbai,Maharashtra,12587.17
+ORD451,CUST007,2025-06-26,Pending,Debit Card,Hyderabad,Telangana,745.17
+ORD452,CUST068,2025-09-08,Delivered,Credit Card,Delhi,Delhi,2968.69
+ORD453,CUST023,2025-07-05,Pending,Credit Card,Kolkata,West Bengal,6123.75
+ORD454,CUST011,2025-06-04,Shipped,Upi,Pune,Maharashtra,691.15
+ORD455,CUST064,2025-07-27,Cancelled,Cod,Jaipur,Rajasthan,14442.91
+ORD456,CUST195,2025-10-22,Shipped,Credit Card,Mumbai,Maharashtra,5932.17
+ORD457,CUST144,2025-04-02,Cancelled,Debit Card,Delhi,Delhi,539.67
+ORD458,CUST110,2025-06-19,Pending,Upi,Bengaluru,Karnataka,7068.69
+ORD459,CUST132,2025-03-11,Shipped,Debit Card,Kolkata,West Bengal,11153.65
+ORD460,CUST167,2025-08-14,Cancelled,Upi,Vijayawada,Andhra Pradesh,3957.88
+ORD461,CUST231,2025-08-29,Cancelled,Cod,Mumbai,Maharashtra,6910.85
+ORD462,CUST144,2025-02-03,Shipped,Net Banking,Coimbatore,Tamil Nadu,4964.82
+ORD463,CUST065,2025-01-08,Cancelled,Credit Card,Pune,Maharashtra,12732.48
+ORD464,CUST136,2025-04-06,Cancelled,Upi,Pune,Maharashtra,14948.36
+ORD465,CUST052,2025-03-11,Cancelled,Debit Card,Bengaluru,Karnataka,1955.15
+ORD466,CUST129,2025-10-11,Pending,Cod,Vijayawada,Andhra Pradesh,12164.49
+ORD467,CUST181,2025-11-26,Shipped,Debit Card,Vijayawada,Andhra Pradesh,9152.86
+ORD468,CUST005,2025-08-12,Shipped,Credit Card,Kolkata,West Bengal,6998.50
+ORD469,CUST155,2025-09-19,Delivered,Debit Card,Bengaluru,Karnataka,1283.12
+ORD470,CUST016,2025-05-02,Cancelled,Debit Card,Vijayawada,Andhra Pradesh,968.77
+ORD471,CUST012,2025-05-25,Delivered,Net Banking,Coimbatore,Tamil Nadu,13481.56
+ORD472,CUST174,2025-11-17,Delivered,Debit Card,Bengaluru,Karnataka,9916.73
+ORD473,CUST116,2025-10-09,Shipped,Net Banking,Kolkata,West Bengal,1303.03
+ORD474,CUST228,2025-11-21,Shipped,Credit Card,Bengaluru,Karnataka,12936.07
+ORD475,CUST131,2025-08-27,Pending,Debit Card,Hyderabad,Telangana,4745.34
+ORD476,CUST152,2025-06-09,Delivered,Cod,Hyderabad,Telangana,12831.88
+ORD477,CUST089,2025-04-02,Cancelled,Debit Card,Coimbatore,Tamil Nadu,10182.01
+ORD478,CUST040,2025-09-26,Pending,Cod,Kolkata,West Bengal,697.43
+ORD479,CUST208,2025-12-06,Cancelled,Upi,Pune,Maharashtra,14064.64
+ORD480,CUST188,2025-11-19,Cancelled,Credit Card,Jaipur,Rajasthan,8115.27
+ORD481,CUST179,2025-05-09,Delivered,Credit Card,Jaipur,Rajasthan,6190.65
+ORD482,CUST051,2025-05-11,Cancelled,Net Banking,Kolkata,West Bengal,2410.07
+ORD483,CUST160,2025-10-31,Cancelled,Cod,Pune,Maharashtra,5691.84
+ORD484,CUST041,2025-12-18,Cancelled,Debit Card,Coimbatore,Tamil Nadu,2477.21
+ORD485,CUST005,2025-09-22,Delivered,Upi,Bengaluru,Karnataka,1517.52
+ORD486,CUST131,2025-01-23,Pending,Credit Card,Jaipur,Rajasthan,9858.11
+ORD487,CUST245,2025-07-24,Delivered,Debit Card,Pune,Maharashtra,739.70
+ORD488,CUST008,2025-09-21,Delivered,Upi,Mumbai,Maharashtra,10437.13
+ORD489,CUST043,2025-12-30,Cancelled,Debit Card,Vijayawada,Andhra Pradesh,1214.03
+ORD490,CUST003,2025-09-09,Pending,Cod,Chennai,Tamil Nadu,12466.19
+ORD491,CUST168,2025-04-19,Cancelled,Debit Card,Coimbatore,Tamil Nadu,12508.57
+ORD492,CUST160,2025-06-22,Pending,Cod,Hyderabad,Telangana,7066.06
+ORD493,CUST068,2025-03-31,Shipped,Upi,Coimbatore,Tamil Nadu,13639.29
+ORD494,CUST023,2025-09-09,Pending,Net Banking,Jaipur,Rajasthan,4791.56
+ORD495,CUST095,2025-01-10,Delivered,Net Banking,Bengaluru,Karnataka,13977.39
+ORD496,CUST077,2025-03-16,Delivered,Upi,Coimbatore,Tamil Nadu,12573.66
+ORD497,CUST169,2025-08-11,Shipped,Credit Card,Mumbai,Maharashtra,3599.87
+ORD498,CUST114,2025-08-14,Delivered,Debit Card,Kolkata,West Bengal,3042.91
+ORD499,CUST162,2025-04-21,Pending,Debit Card,Coimbatore,Tamil Nadu,11186.88
+ORD500,CUST250,2025-03-25,Pending,Upi,Jaipur,Rajasthan,14273.04

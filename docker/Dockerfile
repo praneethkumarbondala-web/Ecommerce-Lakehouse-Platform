@@ -1,7 +1,11 @@
-﻿FROM python:3.12-slim
+﻿FROM python:3.13-slim
 
 WORKDIR /app
 
-RUN pip install --no-cache-dir pandas numpy pyarrow
+COPY requirements.txt .
 
-CMD ["python"]
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY pyspark/ ./pyspark/
+
+CMD ["python", "pyspark/data_quality.py"]

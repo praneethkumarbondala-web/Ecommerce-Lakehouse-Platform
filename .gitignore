@@ -10,3 +10,25 @@ spark-warehouse/
 metastore_db/
 .idea/
 .vscode/
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials
+credentials.*
+secrets.*
+.aws/
+.env
+.env.*
+
+# Local databases and temporary files
+*.sqlite
+*.db
+*.log
+*.tmp
+
+# Python environments
+.pytest_cache/
+.mypy_cache/

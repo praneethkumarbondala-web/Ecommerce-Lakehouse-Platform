@@ -1,0 +1,251 @@
+customer_id,customer_name,email,city,state,country
+CUST001,Ravi Kumar,ravi.kumar001@example.com,Hyderabad,Telangana,India
+CUST002,Priya Sharma,priya.sharma002@example.com,Bengaluru,Karnataka,India
+CUST003,Arjun Reddy,arjun.reddy003@example.com,Chennai,Tamil Nadu,India
+CUST004,Neha Patel,neha.patel004@example.com,Mumbai,Maharashtra,India
+CUST005,Kiran Verma,kiran.verma005@example.com,Delhi,Delhi,India
+CUST006,Sneha Rao,sneha.rao006@example.com,Vijayawada,Andhra Pradesh,India
+CUST007,Manoj Das,manoj.das007@example.com,Kolkata,West Bengal,India
+CUST008,Ananya Iyer,ananya.iyer008@example.com,Coimbatore,Tamil Nadu,India
+CUST009,Vikram Singh,vikram.singh009@example.com,Jaipur,Rajasthan,India
+CUST010,Divya Naidu,divya.naidu010@example.com,Visakhapatnam,Andhra Pradesh,India
+CUST011,Arjun Sharma,customer011@example.com,Jaipur,Rajasthan,India
+CUST012,Suresh Iyer,customer012@example.com,Jaipur,Rajasthan,India
+CUST013,Ravi Rao,customer013@example.com,Jaipur,Rajasthan,India
+CUST014,Ravi Singh,customer014@example.com,Coimbatore,Tamil Nadu,India
+CUST015,Pooja Rao,customer015@example.com,Mumbai,Maharashtra,India
+CUST016,Divya Patel,customer016@example.com,Kolkata,West Bengal,India
+CUST017,Vikram Kumar,customer017@example.com,Delhi,Delhi,India
+CUST018,Ravi Das,customer018@example.com,Chennai,Tamil Nadu,India
+CUST019,Suresh Reddy,customer019@example.com,Mumbai,Maharashtra,India
+CUST020,Neha Rao,customer020@example.com,Delhi,Delhi,India
+CUST021,Manoj Sharma,customer021@example.com,Jaipur,Rajasthan,India
+CUST022,Sneha Patel,customer022@example.com,Mumbai,Maharashtra,India
+CUST023,Arjun Naidu,customer023@example.com,Chennai,Tamil Nadu,India
+CUST024,Priya Iyer,customer024@example.com,Pune,Maharashtra,India
+CUST025,Neha Patel,customer025@example.com,Mumbai,Maharashtra,India
+CUST026,Ravi Singh,customer026@example.com,Hyderabad,Telangana,India
+CUST027,Ajay Verma,customer027@example.com,Jaipur,Rajasthan,India
+CUST028,Suresh Sharma,customer028@example.com,Pune,Maharashtra,India
+CUST029,Priya Sharma,customer029@example.com,Vijayawada,Andhra Pradesh,India
+CUST030,Ananya Verma,customer030@example.com,Mumbai,Maharashtra,India
+CUST031,Vikram Reddy,customer031@example.com,Pune,Maharashtra,India
+CUST032,Suresh Singh,customer032@example.com,Hyderabad,Telangana,India
+CUST033,Rahul Kumar,customer033@example.com,Mumbai,Maharashtra,India
+CUST034,Neha Singh,customer034@example.com,Coimbatore,Tamil Nadu,India
+CUST035,Neha Verma,customer035@example.com,Vijayawada,Andhra Pradesh,India
+CUST036,Divya Reddy,customer036@example.com,Jaipur,Rajasthan,India
+CUST037,Suresh Das,customer037@example.com,Pune,Maharashtra,India
+CUST038,Ananya Kumar,customer038@example.com,Jaipur,Rajasthan,India
+CUST039,Manoj Rao,customer039@example.com,Pune,Maharashtra,India
+CUST040,Ajay Iyer,customer040@example.com,Hyderabad,Telangana,India
+CUST041,Vikram Singh,customer041@example.com,Coimbatore,Tamil Nadu,India
+CUST042,Suresh Patel,customer042@example.com,Kolkata,West Bengal,India
+CUST043,Priya Patel,customer043@example.com,Bengaluru,Karnataka,India
+CUST044,Meena Sharma,customer044@example.com,Coimbatore,Tamil Nadu,India
+CUST045,Manoj Singh,customer045@example.com,Bengaluru,Karnataka,India
+CUST046,Meena Patel,customer046@example.com,Hyderabad,Telangana,India
+CUST047,Neha Rao,customer047@example.com,Chennai,Tamil Nadu,India
+CUST048,Arjun Kumar,customer048@example.com,Pune,Maharashtra,India
+CUST049,Ananya Patel,customer049@example.com,Delhi,Delhi,India
+CUST050,Arjun Rao,customer050@example.com,Pune,Maharashtra,India
+CUST051,Priya Naidu,customer051@example.com,Pune,Maharashtra,India
+CUST052,Ananya Naidu,customer052@example.com,Coimbatore,Tamil Nadu,India
+CUST053,Arjun Patel,customer053@example.com,Chennai,Tamil Nadu,India
+CUST054,Ananya Das,customer054@example.com,Coimbatore,Tamil Nadu,India
+CUST055,Vikram Kumar,customer055@example.com,Delhi,Delhi,India
+CUST056,Divya Reddy,customer056@example.com,Bengaluru,Karnataka,India
+CUST057,Ravi Das,customer057@example.com,Kolkata,West Bengal,India
+CUST058,Ananya Rao,customer058@example.com,Hyderabad,Telangana,India
+CUST059,Vikram Singh,customer059@example.com,Bengaluru,Karnataka,India
+CUST060,Ajay Rao,customer060@example.com,Vijayawada,Andhra Pradesh,India
+CUST061,Priya Iyer,customer061@example.com,Delhi,Delhi,India
+CUST062,Vikram Patel,customer062@example.com,Jaipur,Rajasthan,India
+CUST063,Pooja Rao,customer063@example.com,Chennai,Tamil Nadu,India
+CUST064,Divya Rao,customer064@example.com,Vijayawada,Andhra Pradesh,India
+CUST065,Arjun Patel,customer065@example.com,Jaipur,Rajasthan,India
+CUST066,Kiran Iyer,customer066@example.com,Vijayawada,Andhra Pradesh,India
+CUST067,Ajay Iyer,customer067@example.com,Hyderabad,Telangana,India
+CUST068,Ajay Reddy,customer068@example.com,Chennai,Tamil Nadu,India
+CUST069,Ananya Iyer,customer069@example.com,Jaipur,Rajasthan,India
+CUST070,Kiran Iyer,customer070@example.com,Bengaluru,Karnataka,India
+CUST071,Priya Kumar,customer071@example.com,Kolkata,West Bengal,India
+CUST072,Kiran Verma,customer072@example.com,Coimbatore,Tamil Nadu,India
+CUST073,Vikram Sharma,customer073@example.com,Coimbatore,Tamil Nadu,India
+CUST074,Ananya Naidu,customer074@example.com,Chennai,Tamil Nadu,India
+CUST075,Arjun Rao,customer075@example.com,Chennai,Tamil Nadu,India
+CUST076,Neha Das,customer076@example.com,Mumbai,Maharashtra,India
+CUST077,Sneha Das,customer077@example.com,Mumbai,Maharashtra,India
+CUST078,Priya Rao,customer078@example.com,Kolkata,West Bengal,India
+CUST079,Suresh Iyer,customer079@example.com,Jaipur,Rajasthan,India
+CUST080,Ravi Verma,customer080@example.com,Bengaluru,Karnataka,India
+CUST081,Divya Das,customer081@example.com,Bengaluru,Karnataka,India
+CUST082,Ajay Rao,customer082@example.com,Chennai,Tamil Nadu,India
+CUST083,Manoj Iyer,customer083@example.com,Hyderabad,Telangana,India
+CUST084,Sneha Rao,customer084@example.com,Delhi,Delhi,India
+CUST085,Sneha Sharma,customer085@example.com,Vijayawada,Andhra Pradesh,India
+CUST086,Rahul Iyer,customer086@example.com,Bengaluru,Karnataka,India
+CUST087,Kiran Verma,customer087@example.com,Chennai,Tamil Nadu,India
+CUST088,Kiran Singh,customer088@example.com,Vijayawada,Andhra Pradesh,India
+CUST089,Priya Sharma,customer089@example.com,Bengaluru,Karnataka,India
+CUST090,Priya Das,customer090@example.com,Delhi,Delhi,India
+CUST091,Rahul Iyer,customer091@example.com,Vijayawada,Andhra Pradesh,India
+CUST092,Vikram Iyer,customer092@example.com,Mumbai,Maharashtra,India
+CUST093,Manoj Rao,customer093@example.com,Bengaluru,Karnataka,India
+CUST094,Rahul Sharma,customer094@example.com,Jaipur,Rajasthan,India
+CUST095,Vikram Kumar,customer095@example.com,Vijayawada,Andhra Pradesh,India
+CUST096,Rahul Patel,customer096@example.com,Jaipur,Rajasthan,India
+CUST097,Meena Iyer,customer097@example.com,Delhi,Delhi,India
+CUST098,Rahul Singh,customer098@example.com,Chennai,Tamil Nadu,India
+CUST099,Ajay Das,customer099@example.com,Chennai,Tamil Nadu,India
+CUST100,Rahul Verma,customer100@example.com,Bengaluru,Karnataka,India
+CUST101,Ajay Verma,customer101@example.com,Pune,Maharashtra,India
+CUST102,Sneha Patel,customer102@example.com,Chennai,Tamil Nadu,India
+CUST103,Vikram Naidu,customer103@example.com,Coimbatore,Tamil Nadu,India
+CUST104,Sneha Rao,customer104@example.com,Delhi,Delhi,India
+CUST105,Meena Iyer,customer105@example.com,Coimbatore,Tamil Nadu,India
+CUST106,Ananya Iyer,customer106@example.com,Vijayawada,Andhra Pradesh,India
+CUST107,Sneha Kumar,customer107@example.com,Kolkata,West Bengal,India
+CUST108,Suresh Patel,customer108@example.com,Hyderabad,Telangana,India
+CUST109,Vikram Patel,customer109@example.com,Vijayawada,Andhra Pradesh,India
+CUST110,Vikram Rao,customer110@example.com,Pune,Maharashtra,India
+CUST111,Sneha Reddy,customer111@example.com,Vijayawada,Andhra Pradesh,India
+CUST112,Divya Naidu,customer112@example.com,Vijayawada,Andhra Pradesh,India
+CUST113,Meena Singh,customer113@example.com,Jaipur,Rajasthan,India
+CUST114,Manoj Singh,customer114@example.com,Pune,Maharashtra,India
+CUST115,Rahul Reddy,customer115@example.com,Hyderabad,Telangana,India
+CUST116,Vikram Naidu,customer116@example.com,Mumbai,Maharashtra,India
+CUST117,Meena Patel,customer117@example.com,Hyderabad,Telangana,India
+CUST118,Manoj Patel,customer118@example.com,Bengaluru,Karnataka,India
+CUST119,Suresh Das,customer119@example.com,Delhi,Delhi,India
+CUST120,Ajay Verma,customer120@example.com,Delhi,Delhi,India
+CUST121,Ananya Naidu,customer121@example.com,Pune,Maharashtra,India
+CUST122,Meena Verma,customer122@example.com,Coimbatore,Tamil Nadu,India
+CUST123,Vikram Naidu,customer123@example.com,Hyderabad,Telangana,India
+CUST124,Manoj Verma,customer124@example.com,Hyderabad,Telangana,India
+CUST125,Divya Das,customer125@example.com,Hyderabad,Telangana,India
+CUST126,Ajay Sharma,customer126@example.com,Jaipur,Rajasthan,India
+CUST127,Ajay Verma,customer127@example.com,Hyderabad,Telangana,India
+CUST128,Ravi Kumar,customer128@example.com,Delhi,Delhi,India
+CUST129,Divya Reddy,customer129@example.com,Kolkata,West Bengal,India
+CUST130,Kiran Rao,customer130@example.com,Jaipur,Rajasthan,India
+CUST131,Ananya Das,customer131@example.com,Pune,Maharashtra,India
+CUST132,Manoj Reddy,customer132@example.com,Coimbatore,Tamil Nadu,India
+CUST133,Meena Kumar,customer133@example.com,Bengaluru,Karnataka,India
+CUST134,Suresh Reddy,customer134@example.com,Kolkata,West Bengal,India
+CUST135,Kiran Reddy,customer135@example.com,Mumbai,Maharashtra,India
+CUST136,Suresh Naidu,customer136@example.com,Delhi,Delhi,India
+CUST137,Manoj Singh,customer137@example.com,Pune,Maharashtra,India
+CUST138,Kiran Das,customer138@example.com,Vijayawada,Andhra Pradesh,India
+CUST139,Pooja Patel,customer139@example.com,Mumbai,Maharashtra,India
+CUST140,Priya Das,customer140@example.com,Chennai,Tamil Nadu,India
+CUST141,Priya Kumar,customer141@example.com,Mumbai,Maharashtra,India
+CUST142,Ajay Sharma,customer142@example.com,Coimbatore,Tamil Nadu,India
+CUST143,Arjun Sharma,customer143@example.com,Pune,Maharashtra,India
+CUST144,Arjun Patel,customer144@example.com,Kolkata,West Bengal,India
+CUST145,Sneha Iyer,customer145@example.com,Pune,Maharashtra,India
+CUST146,Priya Verma,customer146@example.com,Kolkata,West Bengal,India
+CUST147,Manoj Singh,customer147@example.com,Hyderabad,Telangana,India
+CUST148,Ananya Singh,customer148@example.com,Mumbai,Maharashtra,India
+CUST149,Arjun Kumar,customer149@example.com,Hyderabad,Telangana,India
+CUST150,Kiran Iyer,customer150@example.com,Pune,Maharashtra,India
+CUST151,Ananya Iyer,customer151@example.com,Hyderabad,Telangana,India
+CUST152,Suresh Patel,customer152@example.com,Jaipur,Rajasthan,India
+CUST153,Priya Sharma,customer153@example.com,Mumbai,Maharashtra,India
+CUST154,Pooja Rao,customer154@example.com,Mumbai,Maharashtra,India
+CUST155,Suresh Iyer,customer155@example.com,Pune,Maharashtra,India
+CUST156,Neha Das,customer156@example.com,Hyderabad,Telangana,India
+CUST157,Kiran Rao,customer157@example.com,Pune,Maharashtra,India
+CUST158,Priya Kumar,customer158@example.com,Coimbatore,Tamil Nadu,India
+CUST159,Ajay Iyer,customer159@example.com,Bengaluru,Karnataka,India
+CUST160,Priya Das,customer160@example.com,Jaipur,Rajasthan,India
+CUST161,Pooja Naidu,customer161@example.com,Bengaluru,Karnataka,India
+CUST162,Pooja Rao,customer162@example.com,Vijayawada,Andhra Pradesh,India
+CUST163,Divya Sharma,customer163@example.com,Delhi,Delhi,India
+CUST164,Ravi Iyer,customer164@example.com,Pune,Maharashtra,India
+CUST165,Divya Reddy,customer165@example.com,Chennai,Tamil Nadu,India
+CUST166,Ananya Verma,customer166@example.com,Mumbai,Maharashtra,India
+CUST167,Manoj Iyer,customer167@example.com,Jaipur,Rajasthan,India
+CUST168,Manoj Singh,customer168@example.com,Jaipur,Rajasthan,India
+CUST169,Vikram Das,customer169@example.com,Coimbatore,Tamil Nadu,India
+CUST170,Suresh Das,customer170@example.com,Bengaluru,Karnataka,India
+CUST171,Vikram Iyer,customer171@example.com,Delhi,Delhi,India
+CUST172,Meena Kumar,customer172@example.com,Delhi,Delhi,India
+CUST173,Pooja Patel,customer173@example.com,Bengaluru,Karnataka,India
+CUST174,Meena Rao,customer174@example.com,Hyderabad,Telangana,India
+CUST175,Pooja Kumar,customer175@example.com,Bengaluru,Karnataka,India
+CUST176,Ajay Sharma,customer176@example.com,Hyderabad,Telangana,India
+CUST177,Vikram Sharma,customer177@example.com,Coimbatore,Tamil Nadu,India
+CUST178,Neha Reddy,customer178@example.com,Coimbatore,Tamil Nadu,India
+CUST179,Suresh Reddy,customer179@example.com,Pune,Maharashtra,India
+CUST180,Priya Rao,customer180@example.com,Delhi,Delhi,India
+CUST181,Divya Naidu,customer181@example.com,Vijayawada,Andhra Pradesh,India
+CUST182,Manoj Singh,customer182@example.com,Delhi,Delhi,India
+CUST183,Ajay Rao,customer183@example.com,Coimbatore,Tamil Nadu,India
+CUST184,Rahul Patel,customer184@example.com,Bengaluru,Karnataka,India
+CUST185,Pooja Patel,customer185@example.com,Coimbatore,Tamil Nadu,India
+CUST186,Ravi Sharma,customer186@example.com,Delhi,Delhi,India
+CUST187,Ajay Patel,customer187@example.com,Pune,Maharashtra,India
+CUST188,Priya Patel,customer188@example.com,Pune,Maharashtra,India
+CUST189,Divya Rao,customer189@example.com,Pune,Maharashtra,India
+CUST190,Ajay Naidu,customer190@example.com,Pune,Maharashtra,India
+CUST191,Sneha Rao,customer191@example.com,Vijayawada,Andhra Pradesh,India
+CUST192,Ajay Naidu,customer192@example.com,Delhi,Delhi,India
+CUST193,Manoj Kumar,customer193@example.com,Pune,Maharashtra,India
+CUST194,Rahul Rao,customer194@example.com,Mumbai,Maharashtra,India
+CUST195,Arjun Rao,customer195@example.com,Pune,Maharashtra,India
+CUST196,Kiran Patel,customer196@example.com,Coimbatore,Tamil Nadu,India
+CUST197,Vikram Sharma,customer197@example.com,Jaipur,Rajasthan,India
+CUST198,Ananya Verma,customer198@example.com,Coimbatore,Tamil Nadu,India
+CUST199,Neha Iyer,customer199@example.com,Kolkata,West Bengal,India
+CUST200,Priya Iyer,customer200@example.com,Vijayawada,Andhra Pradesh,India
+CUST201,Ravi Iyer,customer201@example.com,Chennai,Tamil Nadu,India
+CUST202,Suresh Patel,customer202@example.com,Bengaluru,Karnataka,India
+CUST203,Ravi Sharma,customer203@example.com,Hyderabad,Telangana,India
+CUST204,Meena Rao,customer204@example.com,Kolkata,West Bengal,India
+CUST205,Neha Singh,customer205@example.com,Mumbai,Maharashtra,India
+CUST206,Meena Naidu,customer206@example.com,Pune,Maharashtra,India
+CUST207,Priya Iyer,customer207@example.com,Kolkata,West Bengal,India
+CUST208,Vikram Das,customer208@example.com,Bengaluru,Karnataka,India
+CUST209,Vikram Patel,customer209@example.com,Coimbatore,Tamil Nadu,India
+CUST210,Meena Singh,customer210@example.com,Delhi,Delhi,India
+CUST211,Sneha Sharma,customer211@example.com,Coimbatore,Tamil Nadu,India
+CUST212,Suresh Kumar,customer212@example.com,Jaipur,Rajasthan,India
+CUST213,Vikram Iyer,customer213@example.com,Pune,Maharashtra,India
+CUST214,Neha Kumar,customer214@example.com,Mumbai,Maharashtra,India
+CUST215,Meena Das,customer215@example.com,Delhi,Delhi,India
+CUST216,Ananya Reddy,customer216@example.com,Pune,Maharashtra,India
+CUST217,Vikram Das,customer217@example.com,Bengaluru,Karnataka,India
+CUST218,Neha Rao,customer218@example.com,Vijayawada,Andhra Pradesh,India
+CUST219,Meena Naidu,customer219@example.com,Pune,Maharashtra,India
+CUST220,Vikram Patel,customer220@example.com,Pune,Maharashtra,India
+CUST221,Ajay Iyer,customer221@example.com,Coimbatore,Tamil Nadu,India
+CUST222,Sneha Rao,customer222@example.com,Coimbatore,Tamil Nadu,India
+CUST223,Arjun Sharma,customer223@example.com,Coimbatore,Tamil Nadu,India
+CUST224,Pooja Verma,customer224@example.com,Coimbatore,Tamil Nadu,India
+CUST225,Sneha Iyer,customer225@example.com,Hyderabad,Telangana,India
+CUST226,Ravi Kumar,customer226@example.com,Bengaluru,Karnataka,India
+CUST227,Pooja Sharma,customer227@example.com,Chennai,Tamil Nadu,India
+CUST228,Rahul Verma,customer228@example.com,Kolkata,West Bengal,India
+CUST229,Neha Singh,customer229@example.com,Bengaluru,Karnataka,India
+CUST230,Manoj Verma,customer230@example.com,Vijayawada,Andhra Pradesh,India
+CUST231,Pooja Naidu,customer231@example.com,Kolkata,West Bengal,India
+CUST232,Divya Verma,customer232@example.com,Jaipur,Rajasthan,India
+CUST233,Pooja Verma,customer233@example.com,Kolkata,West Bengal,India
+CUST234,Vikram Reddy,customer234@example.com,Vijayawada,Andhra Pradesh,India
+CUST235,Vikram Reddy,customer235@example.com,Hyderabad,Telangana,India
+CUST236,Kiran Kumar,customer236@example.com,Delhi,Delhi,India
+CUST237,Rahul Naidu,customer237@example.com,Kolkata,West Bengal,India
+CUST238,Suresh Naidu,customer238@example.com,Jaipur,Rajasthan,India
+CUST239,Arjun Naidu,customer239@example.com,Bengaluru,Karnataka,India
+CUST240,Manoj Rao,customer240@example.com,Pune,Maharashtra,India
+CUST241,Sneha Iyer,customer241@example.com,Jaipur,Rajasthan,India
+CUST242,Suresh Das,customer242@example.com,Jaipur,Rajasthan,India
+CUST243,Meena Singh,customer243@example.com,Jaipur,Rajasthan,India
+CUST244,Sneha Naidu,customer244@example.com,Jaipur,Rajasthan,India
+CUST245,Priya Naidu,customer245@example.com,Kolkata,West Bengal,India
+CUST246,Vikram Reddy,customer246@example.com,Mumbai,Maharashtra,India
+CUST247,Meena Naidu,customer247@example.com,Vijayawada,Andhra Pradesh,India
+CUST248,Kiran Naidu,customer248@example.com,Bengaluru,Karnataka,India
+CUST249,Pooja Singh,customer249@example.com,Delhi,Delhi,India
+CUST250,Ravi Kumar,customer250@example.com,Vijayawada,Andhra Pradesh,India

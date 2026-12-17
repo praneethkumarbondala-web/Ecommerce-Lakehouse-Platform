@@ -1,0 +1,251 @@
+customer_id,first_name,last_name,email,phone,city,state,country,signup_date
+CUST001,Ravi,Kumar,ravi.kumar001@example.com,9000000001,Hyderabad,Telangana,India,2025-01-10
+CUST002,Priya,Sharma,priya.sharma002@example.com,9000000002,Bengaluru,Karnataka,India,2025-01-12
+CUST003,Arjun,Reddy,arjun.reddy003@example.com,9000000003,Chennai,Tamil Nadu,India,2025-01-15
+CUST004,Neha,Patel,neha.patel004@example.com,9000000004,Mumbai,Maharashtra,India,2025-01-18
+CUST005,Kiran,Verma,kiran.verma005@example.com,9000000005,Delhi,Delhi,India,2025-01-20
+CUST006,Sneha,Rao,sneha.rao006@example.com,9000000006,Vijayawada,Andhra Pradesh,India,2025-01-22
+CUST007,Manoj,Das,manoj.das007@example.com,9000000007,Kolkata,West Bengal,India,2025-01-25
+CUST008,Ananya,Iyer,ananya.iyer008@example.com,9000000008,Coimbatore,Tamil Nadu,India,2025-01-28
+CUST009,Vikram,Singh,vikram.singh009@example.com,9000000009,Jaipur,Rajasthan,India,2025-02-01
+CUST010,Divya,Naidu,divya.naidu010@example.com,9000000010,Visakhapatnam,Andhra Pradesh,India,2025-02-05
+CUST011,Arjun,Sharma,customer011@example.com,9000000011,Jaipur,Rajasthan,India,2025-01-07
+CUST012,Suresh,Iyer,customer012@example.com,9000000012,Jaipur,Rajasthan,India,2025-04-11
+CUST013,Ravi,Rao,customer013@example.com,9000000013,Jaipur,Rajasthan,India,2025-05-20
+CUST014,Ravi,Singh,customer014@example.com,9000000014,Coimbatore,Tamil Nadu,India,2025-12-02
+CUST015,Pooja,Rao,customer015@example.com,9000000015,Mumbai,Maharashtra,India,2025-10-10
+CUST016,Divya,Patel,customer016@example.com,9000000016,Kolkata,West Bengal,India,2025-05-10
+CUST017,Vikram,Kumar,customer017@example.com,9000000017,Delhi,Delhi,India,2025-11-05
+CUST018,Ravi,Das,customer018@example.com,9000000018,Chennai,Tamil Nadu,India,2025-10-06
+CUST019,Suresh,Reddy,customer019@example.com,9000000019,Mumbai,Maharashtra,India,2025-08-11
+CUST020,Neha,Rao,customer020@example.com,9000000020,Delhi,Delhi,India,2025-06-15
+CUST021,Manoj,Sharma,customer021@example.com,9000000021,Jaipur,Rajasthan,India,2025-12-14
+CUST022,Sneha,Patel,customer022@example.com,9000000022,Mumbai,Maharashtra,India,2025-09-13
+CUST023,Arjun,Naidu,customer023@example.com,9000000023,Chennai,Tamil Nadu,India,2025-06-10
+CUST024,Priya,Iyer,customer024@example.com,9000000024,Pune,Maharashtra,India,2025-03-16
+CUST025,Neha,Patel,customer025@example.com,9000000025,Mumbai,Maharashtra,India,2025-02-10
+CUST026,Ravi,Singh,customer026@example.com,9000000026,Hyderabad,Telangana,India,2025-08-26
+CUST027,Ajay,Verma,customer027@example.com,9000000027,Jaipur,Rajasthan,India,2025-08-02
+CUST028,Suresh,Sharma,customer028@example.com,9000000028,Pune,Maharashtra,India,2025-09-06
+CUST029,Priya,Sharma,customer029@example.com,9000000029,Vijayawada,Andhra Pradesh,India,2025-05-19
+CUST030,Ananya,Verma,customer030@example.com,9000000030,Mumbai,Maharashtra,India,2025-10-12
+CUST031,Vikram,Reddy,customer031@example.com,9000000031,Pune,Maharashtra,India,2025-12-07
+CUST032,Suresh,Singh,customer032@example.com,9000000032,Hyderabad,Telangana,India,2025-01-14
+CUST033,Rahul,Kumar,customer033@example.com,9000000033,Mumbai,Maharashtra,India,2025-05-06
+CUST034,Neha,Singh,customer034@example.com,9000000034,Coimbatore,Tamil Nadu,India,2025-01-15
+CUST035,Neha,Verma,customer035@example.com,9000000035,Vijayawada,Andhra Pradesh,India,2025-03-29
+CUST036,Divya,Reddy,customer036@example.com,9000000036,Jaipur,Rajasthan,India,2025-04-09
+CUST037,Suresh,Das,customer037@example.com,9000000037,Pune,Maharashtra,India,2025-01-26
+CUST038,Ananya,Kumar,customer038@example.com,9000000038,Jaipur,Rajasthan,India,2025-08-16
+CUST039,Manoj,Rao,customer039@example.com,9000000039,Pune,Maharashtra,India,2025-01-23
+CUST040,Ajay,Iyer,customer040@example.com,9000000040,Hyderabad,Telangana,India,2025-05-30
+CUST041,Vikram,Singh,customer041@example.com,9000000041,Coimbatore,Tamil Nadu,India,2025-01-30
+CUST042,Suresh,Patel,customer042@example.com,9000000042,Kolkata,West Bengal,India,2025-01-06
+CUST043,Priya,Patel,customer043@example.com,9000000043,Bengaluru,Karnataka,India,2025-10-14
+CUST044,Meena,Sharma,customer044@example.com,9000000044,Coimbatore,Tamil Nadu,India,2025-08-10
+CUST045,Manoj,Singh,customer045@example.com,9000000045,Bengaluru,Karnataka,India,2025-05-25
+CUST046,Meena,Patel,customer046@example.com,9000000046,Hyderabad,Telangana,India,2025-02-22
+CUST047,Neha,Rao,customer047@example.com,9000000047,Chennai,Tamil Nadu,India,2025-09-17
+CUST048,Arjun,Kumar,customer048@example.com,9000000048,Pune,Maharashtra,India,2025-02-08
+CUST049,Ananya,Patel,customer049@example.com,9000000049,Delhi,Delhi,India,2025-07-08
+CUST050,Arjun,Rao,customer050@example.com,9000000050,Pune,Maharashtra,India,2025-03-03
+CUST051,Priya,Naidu,customer051@example.com,9000000051,Pune,Maharashtra,India,2025-02-13
+CUST052,Ananya,Naidu,customer052@example.com,9000000052,Coimbatore,Tamil Nadu,India,2025-11-24
+CUST053,Arjun,Patel,customer053@example.com,9000000053,Chennai,Tamil Nadu,India,2025-04-12
+CUST054,Ananya,Das,customer054@example.com,9000000054,Coimbatore,Tamil Nadu,India,2025-05-02
+CUST055,Vikram,Kumar,customer055@example.com,9000000055,Delhi,Delhi,India,2025-11-03
+CUST056,Divya,Reddy,customer056@example.com,9000000056,Bengaluru,Karnataka,India,2025-01-02
+CUST057,Ravi,Das,customer057@example.com,9000000057,Kolkata,West Bengal,India,2025-10-29
+CUST058,Ananya,Rao,customer058@example.com,9000000058,Hyderabad,Telangana,India,2025-09-16
+CUST059,Vikram,Singh,customer059@example.com,9000000059,Bengaluru,Karnataka,India,2025-05-30
+CUST060,Ajay,Rao,customer060@example.com,9000000060,Vijayawada,Andhra Pradesh,India,2025-09-01
+CUST061,Priya,Iyer,customer061@example.com,9000000061,Delhi,Delhi,India,2025-01-10
+CUST062,Vikram,Patel,customer062@example.com,9000000062,Jaipur,Rajasthan,India,2025-06-02
+CUST063,Pooja,Rao,customer063@example.com,9000000063,Chennai,Tamil Nadu,India,2025-08-12
+CUST064,Divya,Rao,customer064@example.com,9000000064,Vijayawada,Andhra Pradesh,India,2025-11-13
+CUST065,Arjun,Patel,customer065@example.com,9000000065,Jaipur,Rajasthan,India,2025-01-06
+CUST066,Kiran,Iyer,customer066@example.com,9000000066,Vijayawada,Andhra Pradesh,India,2025-04-27
+CUST067,Ajay,Iyer,customer067@example.com,9000000067,Hyderabad,Telangana,India,2025-10-08
+CUST068,Ajay,Reddy,customer068@example.com,9000000068,Chennai,Tamil Nadu,India,2025-12-03
+CUST069,Ananya,Iyer,customer069@example.com,9000000069,Jaipur,Rajasthan,India,2025-07-22
+CUST070,Kiran,Iyer,customer070@example.com,9000000070,Bengaluru,Karnataka,India,2025-05-29
+CUST071,Priya,Kumar,customer071@example.com,9000000071,Kolkata,West Bengal,India,2025-04-21
+CUST072,Kiran,Verma,customer072@example.com,9000000072,Coimbatore,Tamil Nadu,India,2025-08-29
+CUST073,Vikram,Sharma,customer073@example.com,9000000073,Coimbatore,Tamil Nadu,India,2025-07-15
+CUST074,Ananya,Naidu,customer074@example.com,9000000074,Chennai,Tamil Nadu,India,2025-11-27
+CUST075,Arjun,Rao,customer075@example.com,9000000075,Chennai,Tamil Nadu,India,2025-11-01
+CUST076,Neha,Das,customer076@example.com,9000000076,Mumbai,Maharashtra,India,2025-08-30
+CUST077,Sneha,Das,customer077@example.com,9000000077,Mumbai,Maharashtra,India,2025-02-03
+CUST078,Priya,Rao,customer078@example.com,9000000078,Kolkata,West Bengal,India,2025-01-21
+CUST079,Suresh,Iyer,customer079@example.com,9000000079,Jaipur,Rajasthan,India,2025-01-18
+CUST080,Ravi,Verma,customer080@example.com,9000000080,Bengaluru,Karnataka,India,2025-11-14
+CUST081,Divya,Das,customer081@example.com,9000000081,Bengaluru,Karnataka,India,2025-09-04
+CUST082,Ajay,Rao,customer082@example.com,9000000082,Chennai,Tamil Nadu,India,2025-01-15
+CUST083,Manoj,Iyer,customer083@example.com,9000000083,Hyderabad,Telangana,India,2025-12-02
+CUST084,Sneha,Rao,customer084@example.com,9000000084,Delhi,Delhi,India,2025-05-13
+CUST085,Sneha,Sharma,customer085@example.com,9000000085,Vijayawada,Andhra Pradesh,India,2025-10-20
+CUST086,Rahul,Iyer,customer086@example.com,9000000086,Bengaluru,Karnataka,India,2025-03-21
+CUST087,Kiran,Verma,customer087@example.com,9000000087,Chennai,Tamil Nadu,India,2025-12-01
+CUST088,Kiran,Singh,customer088@example.com,9000000088,Vijayawada,Andhra Pradesh,India,2025-05-11
+CUST089,Priya,Sharma,customer089@example.com,9000000089,Bengaluru,Karnataka,India,2025-07-16
+CUST090,Priya,Das,customer090@example.com,9000000090,Delhi,Delhi,India,2025-03-21
+CUST091,Rahul,Iyer,customer091@example.com,9000000091,Vijayawada,Andhra Pradesh,India,2025-12-20
+CUST092,Vikram,Iyer,customer092@example.com,9000000092,Mumbai,Maharashtra,India,2025-05-18
+CUST093,Manoj,Rao,customer093@example.com,9000000093,Bengaluru,Karnataka,India,2025-11-10
+CUST094,Rahul,Sharma,customer094@example.com,9000000094,Jaipur,Rajasthan,India,2025-08-12
+CUST095,Vikram,Kumar,customer095@example.com,9000000095,Vijayawada,Andhra Pradesh,India,2025-01-05
+CUST096,Rahul,Patel,customer096@example.com,9000000096,Jaipur,Rajasthan,India,2025-09-17
+CUST097,Meena,Iyer,customer097@example.com,9000000097,Delhi,Delhi,India,2025-11-02
+CUST098,Rahul,Singh,customer098@example.com,9000000098,Chennai,Tamil Nadu,India,2025-05-22
+CUST099,Ajay,Das,customer099@example.com,9000000099,Chennai,Tamil Nadu,India,2025-05-13
+CUST100,Rahul,Verma,customer100@example.com,9000000100,Bengaluru,Karnataka,India,2025-03-02
+CUST101,Ajay,Verma,customer101@example.com,9000000101,Pune,Maharashtra,India,2025-05-26
+CUST102,Sneha,Patel,customer102@example.com,9000000102,Chennai,Tamil Nadu,India,2025-05-07
+CUST103,Vikram,Naidu,customer103@example.com,9000000103,Coimbatore,Tamil Nadu,India,2025-11-07
+CUST104,Sneha,Rao,customer104@example.com,9000000104,Delhi,Delhi,India,2025-04-09
+CUST105,Meena,Iyer,customer105@example.com,9000000105,Coimbatore,Tamil Nadu,India,2025-05-07
+CUST106,Ananya,Iyer,customer106@example.com,9000000106,Vijayawada,Andhra Pradesh,India,2025-12-19
+CUST107,Sneha,Kumar,customer107@example.com,9000000107,Kolkata,West Bengal,India,2025-01-31
+CUST108,Suresh,Patel,customer108@example.com,9000000108,Hyderabad,Telangana,India,2025-04-29
+CUST109,Vikram,Patel,customer109@example.com,9000000109,Vijayawada,Andhra Pradesh,India,2025-03-09
+CUST110,Vikram,Rao,customer110@example.com,9000000110,Pune,Maharashtra,India,2025-03-01
+CUST111,Sneha,Reddy,customer111@example.com,9000000111,Vijayawada,Andhra Pradesh,India,2025-01-24
+CUST112,Divya,Naidu,customer112@example.com,9000000112,Vijayawada,Andhra Pradesh,India,2025-03-21
+CUST113,Meena,Singh,customer113@example.com,9000000113,Jaipur,Rajasthan,India,2025-06-15
+CUST114,Manoj,Singh,customer114@example.com,9000000114,Pune,Maharashtra,India,2025-09-20
+CUST115,Rahul,Reddy,customer115@example.com,9000000115,Hyderabad,Telangana,India,2025-10-01
+CUST116,Vikram,Naidu,customer116@example.com,9000000116,Mumbai,Maharashtra,India,2025-09-18
+CUST117,Meena,Patel,customer117@example.com,9000000117,Hyderabad,Telangana,India,2025-10-09
+CUST118,Manoj,Patel,customer118@example.com,9000000118,Bengaluru,Karnataka,India,2025-09-05
+CUST119,Suresh,Das,customer119@example.com,9000000119,Delhi,Delhi,India,2025-01-17
+CUST120,Ajay,Verma,customer120@example.com,9000000120,Delhi,Delhi,India,2025-04-18
+CUST121,Ananya,Naidu,customer121@example.com,9000000121,Pune,Maharashtra,India,2025-02-20
+CUST122,Meena,Verma,customer122@example.com,9000000122,Coimbatore,Tamil Nadu,India,2025-08-04
+CUST123,Vikram,Naidu,customer123@example.com,9000000123,Hyderabad,Telangana,India,2025-10-11
+CUST124,Manoj,Verma,customer124@example.com,9000000124,Hyderabad,Telangana,India,2025-01-11
+CUST125,Divya,Das,customer125@example.com,9000000125,Hyderabad,Telangana,India,2025-03-21
+CUST126,Ajay,Sharma,customer126@example.com,9000000126,Jaipur,Rajasthan,India,2025-10-04
+CUST127,Ajay,Verma,customer127@example.com,9000000127,Hyderabad,Telangana,India,2025-07-24
+CUST128,Ravi,Kumar,customer128@example.com,9000000128,Delhi,Delhi,India,2025-12-09
+CUST129,Divya,Reddy,customer129@example.com,9000000129,Kolkata,West Bengal,India,2025-07-07
+CUST130,Kiran,Rao,customer130@example.com,9000000130,Jaipur,Rajasthan,India,2025-08-01
+CUST131,Ananya,Das,customer131@example.com,9000000131,Pune,Maharashtra,India,2025-06-04
+CUST132,Manoj,Reddy,customer132@example.com,9000000132,Coimbatore,Tamil Nadu,India,2025-01-27
+CUST133,Meena,Kumar,customer133@example.com,9000000133,Bengaluru,Karnataka,India,2025-07-20
+CUST134,Suresh,Reddy,customer134@example.com,9000000134,Kolkata,West Bengal,India,2025-06-15
+CUST135,Kiran,Reddy,customer135@example.com,9000000135,Mumbai,Maharashtra,India,2025-07-09
+CUST136,Suresh,Naidu,customer136@example.com,9000000136,Delhi,Delhi,India,2025-03-30
+CUST137,Manoj,Singh,customer137@example.com,9000000137,Pune,Maharashtra,India,2025-07-21
+CUST138,Kiran,Das,customer138@example.com,9000000138,Vijayawada,Andhra Pradesh,India,2025-02-18
+CUST139,Pooja,Patel,customer139@example.com,9000000139,Mumbai,Maharashtra,India,2025-02-19
+CUST140,Priya,Das,customer140@example.com,9000000140,Chennai,Tamil Nadu,India,2025-07-07
+CUST141,Priya,Kumar,customer141@example.com,9000000141,Mumbai,Maharashtra,India,2025-07-01
+CUST142,Ajay,Sharma,customer142@example.com,9000000142,Coimbatore,Tamil Nadu,India,2025-12-26
+CUST143,Arjun,Sharma,customer143@example.com,9000000143,Pune,Maharashtra,India,2025-04-27
+CUST144,Arjun,Patel,customer144@example.com,9000000144,Kolkata,West Bengal,India,2025-05-30
+CUST145,Sneha,Iyer,customer145@example.com,9000000145,Pune,Maharashtra,India,2025-05-27
+CUST146,Priya,Verma,customer146@example.com,9000000146,Kolkata,West Bengal,India,2025-01-08
+CUST147,Manoj,Singh,customer147@example.com,9000000147,Hyderabad,Telangana,India,2025-04-29
+CUST148,Ananya,Singh,customer148@example.com,9000000148,Mumbai,Maharashtra,India,2025-06-18
+CUST149,Arjun,Kumar,customer149@example.com,9000000149,Hyderabad,Telangana,India,2025-03-27
+CUST150,Kiran,Iyer,customer150@example.com,9000000150,Pune,Maharashtra,India,2025-10-20
+CUST151,Ananya,Iyer,customer151@example.com,9000000151,Hyderabad,Telangana,India,2025-02-22
+CUST152,Suresh,Patel,customer152@example.com,9000000152,Jaipur,Rajasthan,India,2025-12-20
+CUST153,Priya,Sharma,customer153@example.com,9000000153,Mumbai,Maharashtra,India,2025-10-30
+CUST154,Pooja,Rao,customer154@example.com,9000000154,Mumbai,Maharashtra,India,2025-10-08
+CUST155,Suresh,Iyer,customer155@example.com,9000000155,Pune,Maharashtra,India,2025-04-13
+CUST156,Neha,Das,customer156@example.com,9000000156,Hyderabad,Telangana,India,2025-03-17
+CUST157,Kiran,Rao,customer157@example.com,9000000157,Pune,Maharashtra,India,2025-12-22
+CUST158,Priya,Kumar,customer158@example.com,9000000158,Coimbatore,Tamil Nadu,India,2025-11-22
+CUST159,Ajay,Iyer,customer159@example.com,9000000159,Bengaluru,Karnataka,India,2025-08-18
+CUST160,Priya,Das,customer160@example.com,9000000160,Jaipur,Rajasthan,India,2025-11-20
+CUST161,Pooja,Naidu,customer161@example.com,9000000161,Bengaluru,Karnataka,India,2025-10-21
+CUST162,Pooja,Rao,customer162@example.com,9000000162,Vijayawada,Andhra Pradesh,India,2025-07-28
+CUST163,Divya,Sharma,customer163@example.com,9000000163,Delhi,Delhi,India,2025-10-28
+CUST164,Ravi,Iyer,customer164@example.com,9000000164,Pune,Maharashtra,India,2025-12-15
+CUST165,Divya,Reddy,customer165@example.com,9000000165,Chennai,Tamil Nadu,India,2025-03-11
+CUST166,Ananya,Verma,customer166@example.com,9000000166,Mumbai,Maharashtra,India,2025-06-28
+CUST167,Manoj,Iyer,customer167@example.com,9000000167,Jaipur,Rajasthan,India,2025-11-15
+CUST168,Manoj,Singh,customer168@example.com,9000000168,Jaipur,Rajasthan,India,2025-11-28
+CUST169,Vikram,Das,customer169@example.com,9000000169,Coimbatore,Tamil Nadu,India,2025-07-04
+CUST170,Suresh,Das,customer170@example.com,9000000170,Bengaluru,Karnataka,India,2025-08-12
+CUST171,Vikram,Iyer,customer171@example.com,9000000171,Delhi,Delhi,India,2025-10-03
+CUST172,Meena,Kumar,customer172@example.com,9000000172,Delhi,Delhi,India,2025-11-17
+CUST173,Pooja,Patel,customer173@example.com,9000000173,Bengaluru,Karnataka,India,2025-04-28
+CUST174,Meena,Rao,customer174@example.com,9000000174,Hyderabad,Telangana,India,2025-11-01
+CUST175,Pooja,Kumar,customer175@example.com,9000000175,Bengaluru,Karnataka,India,2025-07-16
+CUST176,Ajay,Sharma,customer176@example.com,9000000176,Hyderabad,Telangana,India,2025-07-16
+CUST177,Vikram,Sharma,customer177@example.com,9000000177,Coimbatore,Tamil Nadu,India,2025-12-26
+CUST178,Neha,Reddy,customer178@example.com,9000000178,Coimbatore,Tamil Nadu,India,2025-11-28
+CUST179,Suresh,Reddy,customer179@example.com,9000000179,Pune,Maharashtra,India,2025-05-17
+CUST180,Priya,Rao,customer180@example.com,9000000180,Delhi,Delhi,India,2025-10-18
+CUST181,Divya,Naidu,customer181@example.com,9000000181,Vijayawada,Andhra Pradesh,India,2025-10-23
+CUST182,Manoj,Singh,customer182@example.com,9000000182,Delhi,Delhi,India,2025-04-29
+CUST183,Ajay,Rao,customer183@example.com,9000000183,Coimbatore,Tamil Nadu,India,2025-11-08
+CUST184,Rahul,Patel,customer184@example.com,9000000184,Bengaluru,Karnataka,India,2025-06-23
+CUST185,Pooja,Patel,customer185@example.com,9000000185,Coimbatore,Tamil Nadu,India,2025-07-24
+CUST186,Ravi,Sharma,customer186@example.com,9000000186,Delhi,Delhi,India,2025-04-14
+CUST187,Ajay,Patel,customer187@example.com,9000000187,Pune,Maharashtra,India,2025-11-20
+CUST188,Priya,Patel,customer188@example.com,9000000188,Pune,Maharashtra,India,2025-06-12
+CUST189,Divya,Rao,customer189@example.com,9000000189,Pune,Maharashtra,India,2025-06-07
+CUST190,Ajay,Naidu,customer190@example.com,9000000190,Pune,Maharashtra,India,2025-11-05
+CUST191,Sneha,Rao,customer191@example.com,9000000191,Vijayawada,Andhra Pradesh,India,2025-10-09
+CUST192,Ajay,Naidu,customer192@example.com,9000000192,Delhi,Delhi,India,2025-09-20
+CUST193,Manoj,Kumar,customer193@example.com,9000000193,Pune,Maharashtra,India,2025-09-19
+CUST194,Rahul,Rao,customer194@example.com,9000000194,Mumbai,Maharashtra,India,2025-08-17
+CUST195,Arjun,Rao,customer195@example.com,9000000195,Pune,Maharashtra,India,2025-12-30
+CUST196,Kiran,Patel,customer196@example.com,9000000196,Coimbatore,Tamil Nadu,India,2025-01-04
+CUST197,Vikram,Sharma,customer197@example.com,9000000197,Jaipur,Rajasthan,India,2025-09-03
+CUST198,Ananya,Verma,customer198@example.com,9000000198,Coimbatore,Tamil Nadu,India,2025-08-14
+CUST199,Neha,Iyer,customer199@example.com,9000000199,Kolkata,West Bengal,India,2025-12-12
+CUST200,Priya,Iyer,customer200@example.com,9000000200,Vijayawada,Andhra Pradesh,India,2025-01-09
+CUST201,Ravi,Iyer,customer201@example.com,9000000201,Chennai,Tamil Nadu,India,2025-11-04
+CUST202,Suresh,Patel,customer202@example.com,9000000202,Bengaluru,Karnataka,India,2025-10-07
+CUST203,Ravi,Sharma,customer203@example.com,9000000203,Hyderabad,Telangana,India,2025-09-12
+CUST204,Meena,Rao,customer204@example.com,9000000204,Kolkata,West Bengal,India,2025-08-13
+CUST205,Neha,Singh,customer205@example.com,9000000205,Mumbai,Maharashtra,India,2025-05-18
+CUST206,Meena,Naidu,customer206@example.com,9000000206,Pune,Maharashtra,India,2025-11-06
+CUST207,Priya,Iyer,customer207@example.com,9000000207,Kolkata,West Bengal,India,2025-10-08
+CUST208,Vikram,Das,customer208@example.com,9000000208,Bengaluru,Karnataka,India,2025-11-28
+CUST209,Vikram,Patel,customer209@example.com,9000000209,Coimbatore,Tamil Nadu,India,2025-05-29
+CUST210,Meena,Singh,customer210@example.com,9000000210,Delhi,Delhi,India,2025-01-13
+CUST211,Sneha,Sharma,customer211@example.com,9000000211,Coimbatore,Tamil Nadu,India,2025-12-27
+CUST212,Suresh,Kumar,customer212@example.com,9000000212,Jaipur,Rajasthan,India,2025-09-21
+CUST213,Vikram,Iyer,customer213@example.com,9000000213,Pune,Maharashtra,India,2025-02-03
+CUST214,Neha,Kumar,customer214@example.com,9000000214,Mumbai,Maharashtra,India,2025-08-31
+CUST215,Meena,Das,customer215@example.com,9000000215,Delhi,Delhi,India,2025-06-24
+CUST216,Ananya,Reddy,customer216@example.com,9000000216,Pune,Maharashtra,India,2025-04-11
+CUST217,Vikram,Das,customer217@example.com,9000000217,Bengaluru,Karnataka,India,2025-01-24
+CUST218,Neha,Rao,customer218@example.com,9000000218,Vijayawada,Andhra Pradesh,India,2025-04-03
+CUST219,Meena,Naidu,customer219@example.com,9000000219,Pune,Maharashtra,India,2025-05-07
+CUST220,Vikram,Patel,customer220@example.com,9000000220,Pune,Maharashtra,India,2025-11-06
+CUST221,Ajay,Iyer,customer221@example.com,9000000221,Coimbatore,Tamil Nadu,India,2025-05-03
+CUST222,Sneha,Rao,customer222@example.com,9000000222,Coimbatore,Tamil Nadu,India,2025-01-17
+CUST223,Arjun,Sharma,customer223@example.com,9000000223,Coimbatore,Tamil Nadu,India,2025-11-12
+CUST224,Pooja,Verma,customer224@example.com,9000000224,Coimbatore,Tamil Nadu,India,2025-09-23
+CUST225,Sneha,Iyer,customer225@example.com,9000000225,Hyderabad,Telangana,India,2025-09-24
+CUST226,Ravi,Kumar,customer226@example.com,9000000226,Bengaluru,Karnataka,India,2025-10-06
+CUST227,Pooja,Sharma,customer227@example.com,9000000227,Chennai,Tamil Nadu,India,2025-06-20
+CUST228,Rahul,Verma,customer228@example.com,9000000228,Kolkata,West Bengal,India,2025-07-05
+CUST229,Neha,Singh,customer229@example.com,9000000229,Bengaluru,Karnataka,India,2025-03-28
+CUST230,Manoj,Verma,customer230@example.com,9000000230,Vijayawada,Andhra Pradesh,India,2025-12-20
+CUST231,Pooja,Naidu,customer231@example.com,9000000231,Kolkata,West Bengal,India,2025-10-20
+CUST232,Divya,Verma,customer232@example.com,9000000232,Jaipur,Rajasthan,India,2025-01-26
+CUST233,Pooja,Verma,customer233@example.com,9000000233,Kolkata,West Bengal,India,2025-04-17
+CUST234,Vikram,Reddy,customer234@example.com,9000000234,Vijayawada,Andhra Pradesh,India,2025-08-23
+CUST235,Vikram,Reddy,customer235@example.com,9000000235,Hyderabad,Telangana,India,2025-04-21
+CUST236,Kiran,Kumar,customer236@example.com,9000000236,Delhi,Delhi,India,2025-02-11
+CUST237,Rahul,Naidu,customer237@example.com,9000000237,Kolkata,West Bengal,India,2025-05-24
+CUST238,Suresh,Naidu,customer238@example.com,9000000238,Jaipur,Rajasthan,India,2025-03-09
+CUST239,Arjun,Naidu,customer239@example.com,9000000239,Bengaluru,Karnataka,India,2025-08-09
+CUST240,Manoj,Rao,customer240@example.com,9000000240,Pune,Maharashtra,India,2025-04-07
+CUST241,Sneha,Iyer,customer241@example.com,9000000241,Jaipur,Rajasthan,India,2025-03-27
+CUST242,Suresh,Das,customer242@example.com,9000000242,Jaipur,Rajasthan,India,2025-12-26
+CUST243,Meena,Singh,customer243@example.com,9000000243,Jaipur,Rajasthan,India,2025-02-14
+CUST244,Sneha,Naidu,customer244@example.com,9000000244,Jaipur,Rajasthan,India,2025-03-01
+CUST245,Priya,Naidu,customer245@example.com,9000000245,Kolkata,West Bengal,India,2025-01-18
+CUST246,Vikram,Reddy,customer246@example.com,9000000246,Mumbai,Maharashtra,India,2025-11-29
+CUST247,Meena,Naidu,customer247@example.com,9000000247,Vijayawada,Andhra Pradesh,India,2025-01-19
+CUST248,Kiran,Naidu,customer248@example.com,9000000248,Bengaluru,Karnataka,India,2025-07-20
+CUST249,Pooja,Singh,customer249@example.com,9000000249,Delhi,Delhi,India,2025-03-28
+CUST250,Ravi,Kumar,customer250@example.com,9000000250,Vijayawada,Andhra Pradesh,India,2025-10-20
